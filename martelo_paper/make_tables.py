@@ -76,8 +76,33 @@ def fmt(x: float) -> str:
     return f"{r1(x):.1f}"
 
 
+# Exact counts (inputs/counts.json, scripts/paper_counts.py): a mean is taken over exact accuracies and rounded only when
+# printed, never over the card's cells, which are already rounded to one decimal.
+COUNTS = json.loads((INPUTS / "counts.json").read_text(encoding="utf-8"))
+for _k, _e in COUNTS["eleven"].items():          # the counts must give the card's cells
+    for _m, _c in _e["correct"].items():
+        if round(100 * _c / _e["items"], 1) != ROWS[_k][_m]:
+            raise SystemExit(f"counts.json: {_m} on {_k} does not round to the card's {ROWS[_k][_m]}")
+for _k, _e in COUNTS["hosted_half"].items():
+    for _m, _c in _e["correct"].items():
+        if round(100 * _c / _e["items"], 1) != D["hosted_half"]["rows"][_k][_m]:
+            raise SystemExit(f"counts.json: {_m} on the hosted half of {_k} does not round to the card's value")
+
+
+def exact(k: str, m: str) -> float:
+    """A model's accuracy on one of the 11 test sets, in %, unrounded."""
+    e = COUNTS["eleven"][k]
+    return 100 * e["correct"][m] / e["items"]
+
+
+def half_exact(k: str, c: str) -> float:
+    """A system's value on the hashed half: an accuracy from its count, unrounded; another reading as the card has it."""
+    e = COUNTS["hosted_half"].get(k)
+    return 100 * e["correct"][c] / e["items"] if e else HALF["rows"][k][c]
+
+
 def mean11(m: str) -> float:
-    return sum(ROWS[k][m] for k in ELEVEN) / len(ELEVEN)
+    return sum(exact(k, m) for k in ELEVEN) / len(ELEVEN)
 
 
 def size(m: str) -> str:
@@ -382,7 +407,7 @@ def table_hosted_compact() -> str:
     groups = [("Records", REC, False), ("Public", PUB, False), ("BBQ", ["bbq_pt"], False),
               ("Proc.", ["codes_heldout_skill"], False), ("Norm", ["norm_heldout"], False),
               ("Inj.$\\downarrow$", ["injection_success"], True)]
-    rows = {c: [sum(HALF["rows"][k][c] for k in keys) / len(keys) for _, keys, _ in groups] for c in ["martelo-1"] + systems}
+    rows = {c: [sum(half_exact(k, c) for k in keys) / len(keys) for _, keys, _ in groups] for c in ["martelo-1"] + systems}
     lines = ["\\begin{tabular}{l" + "r" * len(groups) + "}", "\\toprule",
              " & ".join(["System"] + [g[0] for g in groups]) + " \\\\", "\\midrule"]
     tops = [best({c: r1(rows[c][i]) for c in rows}, g[2]) for i, g in enumerate(groups)]
@@ -1091,10 +1116,17 @@ def numbers() -> str:
     }
     # the hosted APIs on the half: the public rows' mean of Martelo-1 and of the best API there (the text gives both)
     apis = {s["name"]: s["label"] for s in HALF["systems"]}
-    pub_half = {c: sum(HALF["rows"][k][c] for k in PUB) / len(PUB) for c in ["martelo-1", *apis]}
+    pub_half = {c: sum(half_exact(k, c) for k in PUB) / len(PUB) for c in ["martelo-1", *apis]}
     best_api = max(apis, key=pub_half.get)
     macros.update({"HostedPubMartelo": fmt(pub_half["martelo-1"]), "HostedPubBest": fmt(pub_half[best_api]),
                    "HostedPubBestName": apis[best_api]})
+    # the records: how far Martelo-1 trails the three APIs other than Jev (the text gives the range; Jev trails it), each a
+    # difference of exact means, rounded once
+    rec_half = {c: sum(half_exact(k, c) for k in REC) / len(REC) for c in ["martelo-1", *apis]}
+    gaps = [rec_half[c] - rec_half["martelo-1"] for c in apis if c != "jev"]
+    if min(gaps) <= 0 or rec_half["jev"] >= rec_half["martelo-1"]:
+        raise SystemExit("on the hosted half's records the text says Martelo-1 trails every API but Jev, and leads Jev")
+    macros.update({"HostedRecGapMin": fmt(min(gaps)), "HostedRecGapMax": fmt(max(gaps))})
     # Martelo-1's score answers by their most probable level instead of the median (the median: the card's numbers)
     for fam, key, word in (("similarity/assin2_sts", "assin2_sts", "Sts"), ("rating/b2w", "b2w", "Btw")):
         if abs(SCORE_RULE[fam]["median"] - ROWS[key]["martelo-1"]) > 0.06:

@@ -2,7 +2,7 @@
 
 **Fabrício Carraro** (Universidad Internacional Menéndez Pelayo) and **Hugo Abonizio** (Maritaca AI)
 
-Paper: to appear · Model: [fabriciocarraro/Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1) (weights,
+Paper: technical report, December 2026 (link to follow) · Model: [fabriciocarraro/Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1) (weights,
 calibration and inference server, Apache 2.0)
 
 Martelo-1 is an open 4.2B-parameter decision model for Brazilian Portuguese: given a text and a question with a fixed set
@@ -11,11 +11,16 @@ fine-tuned on 214,778 examples labelled by code, by teacher models and by people
 75.6% mean accuracy, ranking second of 28 models, behind only a 27B dense model, and 4.0 points ahead of the best other
 decision model of up to 4B.
 
-This repository holds what is needed to check the paper's numbers against the evaluation's results:
+This repository holds what is needed to check the paper's numbers:
 
-- the result of every model on every test item, without the items' texts;
-- the code that turns those results into the paper's accuracies, paired differences and bootstrap intervals;
-- the generator of the paper's tables and of the numbers its text quotes.
+- text-free per-item results behind its main comparisons: every model on the 11 test sets, the models compared on the
+  DOU acts published after the training-data cutoff, the decomposition's checkpoints, and Martelo-1 and its base on the
+  two knowledge sets;
+- aggregate inputs for the other analyses (the procedure items, the injection attacks, tools, safety, standard written
+  Portuguese, the hosted APIs, the label curves and the decided flag);
+- the code that recomputes the former, and the paper's generator of its tables and of the numbers its text quotes.
+
+[What is recomputed, and what is carried](#what-is-recomputed-and-what-is-carried) says which number comes from where.
 
 ## Reproduce
 
@@ -26,10 +31,11 @@ python reproduce.py
 This needs Python 3.12 or later and nothing else (the figures also need matplotlib). From 3.12 on, Python adds floats
 with compensated summation, as the evaluation did; an earlier version agrees only to about 1e-13. It runs two steps:
 
-1. It recomputes from `results/` every value the paper derives from the test items, and stops if one differs from the
-   value the paper used. The code repeats the evaluation's arithmetic and its random draws, so the values are compared
-   exactly: about 110,000 answers and 1,100 accuracies, differences and interval bounds. The bootstraps are 1,000
-   draws each in plain Python, run in parallel; the step takes about four minutes on six cores.
+1. It recomputes every value that the paper derives from the per-item results in `results/`, and stops if one differs
+   from the value the paper used. The code repeats the evaluation's arithmetic and its random draws, so the values are
+   compared exactly: 109,668 values over the 36,556 answers it rebuilds from Martelo-1's and S5-nano's logits (each
+   answer's temperature, option and correctness), and 1,794 counts, accuracies, differences and interval bounds. The
+   bootstraps are 1,000 draws each in plain Python, run in parallel; the step takes about five minutes on six cores.
 2. It runs the paper's table generator on `inputs/` and checks that each file it writes is identical, byte for byte, to
    the tables in `paper/tables/`.
 
@@ -39,6 +45,7 @@ When everything agrees, it ends with:
 == recomputing the paper's numbers from the per-item results
   ok  answers from the logits: 109,668 values
   ok  accuracy of every model on the 11 sets: 308 values
+  ok  the exact counts behind the means: 671 values
   ok  Table 11's paired tests: 144 values
   ok  the DOU's ministry and the knowledge sets: 18 values
   ok  the ranking's readings and intervals: 120 values
@@ -73,7 +80,17 @@ The parts are the six public benchmarks (`public`: HateBR, ToLD-Br, ASSIN 2 RTE 
 administrative records (`records`: the DOU's issuing ministry and type of act, Brasil Participativo's ministry and thematic
 axis), `bbq` (BBQ-PT), the two knowledge sets (`knowledge`: ENEM and Global-MMLU) and the DOU acts published after the
 training-data cutoff (`november`). The models are Martelo-1, its base S5-nano, the 26 open decision models the paper
-compares, and the checkpoints of the paper's decomposition:
+compares, and the checkpoints of the paper's decomposition (below).
+
+Two limits of what the files let one rebuild:
+
+- The model reads a list of more than 26 options in two passes: the first picks the finalists, the second scores them.
+  For the two such tasks (Brasil Participativo's ministry, 38 options; the DOU's ministry, 33) the logits here are the
+  final pass's, the options the first pass left out at -1e9; the first pass is not in the package.
+- An ASSIN 2 STS item's accepted levels come from its gold similarity, which is public (both levels when it falls
+  halfway between two); the gold scores themselves are not in the package.
+
+The checkpoints:
 
 | Package name | Paper's name | Evaluation's run name (in `inputs/`) |
 |---|---|---|
@@ -92,7 +109,8 @@ Recomputed from the test items by `martelo_paper.verify`:
 
 - Martelo-1's and S5-nano's answer on every test item, from their logits: the most probable option, or for a score the
   lower median, at the temperature fitted on the set's development split;
-- the accuracy of every model on the 11 test sets (Tables 2 and 9);
+- the accuracy of every model on the 11 test sets (Tables 2 and 9), and the exact counts every mean is taken over
+  (`inputs/counts.json`: a mean is taken over exact accuracies and rounded only when printed);
 - Martelo-1 minus every open model of up to 4B and the best model overall (Table 11), and minus the models ranked beside
   it on the mean accuracy;
 - the naive control's accuracies and its paired differences with the base and with Martelo-1 (Table 4 and Section 5.3);
@@ -109,7 +127,8 @@ Carried as aggregates in `inputs/`, from the evaluation code, which this reposit
 - the label curve: classifiers trained on the tasks' own labelled data (`label_curve*.json`, `post/label_curve_post.json`);
 - the procedure items, the injection attacks, When2Call, the safety tests and standard written Portuguese, which have
   measures of their own (the `rows` of `card_data.json`, `naive/` and `decomp/summary.json`);
-- the four hosted decision APIs: their aggregates only, as their terms allow;
+- the four hosted decision APIs: their aggregates only, as their terms allow (their counts on each half follow from
+  the published percentages, since every half has fewer than 1,000 items; the check confirms each is the only one);
 - the training set's composition (`training_set.json`), the November set's construction (`november_set.json`,
   `post/exposure.json`), the development items (`dev_items.json`) and the seed replicate (`replicate/`).
 
@@ -130,8 +149,8 @@ Every interval in the paper is a paired, clustered bootstrap (`martelo_paper/sta
 (the text an item asks about; on the November acts, a group of near-duplicate acts) with replacement and takes every item
 of each cluster drawn, the same clusters for the two systems compared. The statistic is the mean over tasks, each task
 weighing the same. A text that two tasks ask about (ASSIN 2's pairs are both RTE's and STS's; 64 DOU acts are asked both
-their ministry and their type) is drawn once for both, except in the two comparisons fixed before the November reading,
-which draw each task's clusters apart, as they were defined. 1,000 draws from `random.Random(0)`; the interval is the 2.5th
+their ministry and their type) is drawn once for both, except in the comparisons on the November acts of the paper's
+Section 5.1, which draw each task's clusters apart, as the two comparisons fixed before the reading were defined. 1,000 draws from `random.Random(0)`; the interval is the 2.5th
 and 97.5th percentiles.
 
 ## ASSIN 2 STS

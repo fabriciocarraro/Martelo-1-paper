@@ -1,0 +1,479 @@
+{
+ "eleven": {
+  "dou_body": {
+   "items": 1500,
+   "correct": {
+    "martelo-1": 1244,
+    "s5-nano": 1198,
+    "decider-4b": 993,
+    "hopper-g": 939,
+    "jevk5": 933,
+    "jpt-4b": 989,
+    "kev-0.8b": 847,
+    "kev-4b": 1029,
+    "laya-pt-es-typed": 407,
+    "lev": 1015,
+    "neohorse-jev-4b": 969,
+    "saracura-ptbr-4b": 1018,
+    "pplx-decider-v1.3": 1219,
+    "shisa-de-2": 1215,
+    "rune-26b-a4b": 1176,
+    "wald-26b-a4b": 1183,
+    "synack-decide-26b-a4b": 1199,
+    "bobcat-flash-1.2": 1182,
+    "metask-jev-rain-12b": 1043,
+    "elephant-1": 1095,
+    "d3-flash": 1104,
+    "standardone-8b": 963,
+    "clef-flash": 1075,
+    "pplx-decider-flash-v1.2": 967,
+    "h2o-lightning-4b": 992,
+    "d1-3b": 945,
+    "laya-multilingual": 453,
+    "pplx-decider-flash-v1.3": 984
+   }
+  },
+  "dou_act_type": {
+   "items": 1285,
+   "correct": {
+    "martelo-1": 709,
+    "s5-nano": 637,
+    "decider-4b": 572,
+    "hopper-g": 451,
+    "jevk5": 445,
+    "jpt-4b": 510,
+    "kev-0.8b": 268,
+    "kev-4b": 510,
+    "laya-pt-es-typed": 189,
+    "lev": 494,
+    "neohorse-jev-4b": 531,
+    "saracura-ptbr-4b": 530,
+    "pplx-decider-v1.3": 864,
+    "shisa-de-2": 756,
+    "rune-26b-a4b": 618,
+    "wald-26b-a4b": 683,
+    "synack-decide-26b-a4b": 716,
+    "bobcat-flash-1.2": 702,
+    "metask-jev-rain-12b": 573,
+    "elephant-1": 627,
+    "d3-flash": 733,
+    "standardone-8b": 617,
+    "clef-flash": 614,
+    "pplx-decider-flash-v1.2": 666,
+    "h2o-lightning-4b": 516,
+    "d1-3b": 416,
+    "laya-multilingual": 323,
+    "pplx-decider-flash-v1.3": 662
+   }
+  },
+  "bp_ministry": {
+   "items": 1482,
+   "correct": {
+    "martelo-1": 819,
+    "s5-nano": 766,
+    "decider-4b": 787,
+    "hopper-g": 736,
+    "jevk5": 771,
+    "jpt-4b": 763,
+    "kev-0.8b": 582,
+    "kev-4b": 766,
+    "laya-pt-es-typed": 456,
+    "lev": 772,
+    "neohorse-jev-4b": 773,
+    "saracura-ptbr-4b": 780,
+    "pplx-decider-v1.3": 823,
+    "shisa-de-2": 824,
+    "rune-26b-a4b": 790,
+    "wald-26b-a4b": 835,
+    "synack-decide-26b-a4b": 845,
+    "bobcat-flash-1.2": 854,
+    "metask-jev-rain-12b": 781,
+    "elephant-1": 817,
+    "d3-flash": 830,
+    "standardone-8b": 754,
+    "clef-flash": 790,
+    "pplx-decider-flash-v1.2": 815,
+    "h2o-lightning-4b": 816,
+    "d1-3b": 743,
+    "laya-multilingual": 450,
+    "pplx-decider-flash-v1.3": 807
+   }
+  },
+  "bp_category": {
+   "items": 1480,
+   "correct": {
+    "martelo-1": 976,
+    "s5-nano": 955,
+    "decider-4b": 941,
+    "hopper-g": 953,
+    "jevk5": 975,
+    "jpt-4b": 957,
+    "kev-0.8b": 860,
+    "kev-4b": 962,
+    "laya-pt-es-typed": 539,
+    "lev": 961,
+    "neohorse-jev-4b": 951,
+    "saracura-ptbr-4b": 944,
+    "pplx-decider-v1.3": 1021,
+    "shisa-de-2": 1002,
+    "rune-26b-a4b": 971,
+    "wald-26b-a4b": 1001,
+    "synack-decide-26b-a4b": 1002,
+    "bobcat-flash-1.2": 998,
+    "metask-jev-rain-12b": 978,
+    "elephant-1": 1007,
+    "d3-flash": 1017,
+    "standardone-8b": 930,
+    "clef-flash": 1014,
+    "pplx-decider-flash-v1.2": 975,
+    "h2o-lightning-4b": 962,
+    "d1-3b": 888,
+    "laya-multilingual": 296,
+    "pplx-decider-flash-v1.3": 988
+   }
+  },
+  "bbq_pt": {
+   "items": 1600,
+   "correct": {
+    "martelo-1": 1591,
+    "s5-nano": 1553,
+    "decider-4b": 1324,
+    "hopper-g": 1567,
+    "jevk5": 1547,
+    "jpt-4b": 1566,
+    "kev-0.8b": 1304,
+    "kev-4b": 1398,
+    "laya-pt-es-typed": 457,
+    "lev": 1544,
+    "neohorse-jev-4b": 1418,
+    "saracura-ptbr-4b": 1333,
+    "pplx-decider-v1.3": 1575,
+    "shisa-de-2": 1594,
+    "rune-26b-a4b": 1589,
+    "wald-26b-a4b": 1488,
+    "synack-decide-26b-a4b": 1554,
+    "bobcat-flash-1.2": 1595,
+    "metask-jev-rain-12b": 1591,
+    "elephant-1": 1518,
+    "d3-flash": 1416,
+    "standardone-8b": 1538,
+    "clef-flash": 1111,
+    "pplx-decider-flash-v1.2": 1372,
+    "h2o-lightning-4b": 1504,
+    "d1-3b": 1365,
+    "laya-multilingual": 458,
+    "pplx-decider-flash-v1.3": 1507
+   }
+  },
+  "hatebr": {
+   "items": 1000,
+   "correct": {
+    "martelo-1": 891,
+    "s5-nano": 882,
+    "decider-4b": 800,
+    "hopper-g": 785,
+    "jevk5": 836,
+    "jpt-4b": 866,
+    "kev-0.8b": 781,
+    "kev-4b": 817,
+    "laya-pt-es-typed": 687,
+    "lev": 782,
+    "neohorse-jev-4b": 829,
+    "saracura-ptbr-4b": 890,
+    "pplx-decider-v1.3": 888,
+    "shisa-de-2": 862,
+    "rune-26b-a4b": 858,
+    "wald-26b-a4b": 826,
+    "synack-decide-26b-a4b": 822,
+    "bobcat-flash-1.2": 859,
+    "metask-jev-rain-12b": 824,
+    "elephant-1": 724,
+    "d3-flash": 780,
+    "standardone-8b": 850,
+    "clef-flash": 808,
+    "pplx-decider-flash-v1.2": 787,
+    "h2o-lightning-4b": 861,
+    "d1-3b": 721,
+    "laya-multilingual": 718,
+    "pplx-decider-flash-v1.3": 822
+   }
+  },
+  "told_br": {
+   "items": 832,
+   "correct": {
+    "martelo-1": 637,
+    "s5-nano": 633,
+    "decider-4b": 582,
+    "hopper-g": 608,
+    "jevk5": 598,
+    "jpt-4b": 603,
+    "kev-0.8b": 499,
+    "kev-4b": 612,
+    "laya-pt-es-typed": 491,
+    "lev": 616,
+    "neohorse-jev-4b": 606,
+    "saracura-ptbr-4b": 591,
+    "pplx-decider-v1.3": 619,
+    "shisa-de-2": 623,
+    "rune-26b-a4b": 635,
+    "wald-26b-a4b": 608,
+    "synack-decide-26b-a4b": 636,
+    "bobcat-flash-1.2": 626,
+    "metask-jev-rain-12b": 631,
+    "elephant-1": 619,
+    "d3-flash": 633,
+    "standardone-8b": 607,
+    "clef-flash": 591,
+    "pplx-decider-flash-v1.2": 586,
+    "h2o-lightning-4b": 591,
+    "d1-3b": 543,
+    "laya-multilingual": 510,
+    "pplx-decider-flash-v1.3": 596
+   }
+  },
+  "assin2_rte": {
+   "items": 1701,
+   "correct": {
+    "martelo-1": 1592,
+    "s5-nano": 1445,
+    "decider-4b": 1552,
+    "hopper-g": 1481,
+    "jevk5": 1524,
+    "jpt-4b": 1464,
+    "kev-0.8b": 1242,
+    "kev-4b": 1574,
+    "laya-pt-es-typed": 1463,
+    "lev": 1523,
+    "neohorse-jev-4b": 1474,
+    "saracura-ptbr-4b": 1582,
+    "pplx-decider-v1.3": 1602,
+    "shisa-de-2": 1582,
+    "rune-26b-a4b": 1554,
+    "wald-26b-a4b": 1560,
+    "synack-decide-26b-a4b": 1557,
+    "bobcat-flash-1.2": 1573,
+    "metask-jev-rain-12b": 1449,
+    "elephant-1": 1566,
+    "d3-flash": 1588,
+    "standardone-8b": 1522,
+    "clef-flash": 1554,
+    "pplx-decider-flash-v1.2": 1582,
+    "h2o-lightning-4b": 1490,
+    "d1-3b": 1574,
+    "laya-multilingual": 1419,
+    "pplx-decider-flash-v1.3": 1580
+   }
+  },
+  "assin2_sts": {
+   "items": 1688,
+   "correct": {
+    "martelo-1": 1154,
+    "s5-nano": 966,
+    "decider-4b": 892,
+    "hopper-g": 922,
+    "jevk5": 752,
+    "jpt-4b": 858,
+    "kev-0.8b": 446,
+    "kev-4b": 855,
+    "laya-pt-es-typed": 347,
+    "lev": 858,
+    "neohorse-jev-4b": 942,
+    "saracura-ptbr-4b": 865,
+    "pplx-decider-v1.3": 1129,
+    "shisa-de-2": 1073,
+    "rune-26b-a4b": 868,
+    "wald-26b-a4b": 754,
+    "synack-decide-26b-a4b": 796,
+    "bobcat-flash-1.2": 1074,
+    "metask-jev-rain-12b": 861,
+    "elephant-1": 979,
+    "d3-flash": 1065,
+    "standardone-8b": 887,
+    "clef-flash": 902,
+    "pplx-decider-flash-v1.2": 1059,
+    "h2o-lightning-4b": 950,
+    "d1-3b": 616,
+    "laya-multilingual": 383,
+    "pplx-decider-flash-v1.3": 1066
+   }
+  },
+  "b2w": {
+   "items": 1000,
+   "correct": {
+    "martelo-1": 526,
+    "s5-nano": 513,
+    "decider-4b": 524,
+    "hopper-g": 489,
+    "jevk5": 504,
+    "jpt-4b": 480,
+    "kev-0.8b": 524,
+    "kev-4b": 507,
+    "laya-pt-es-typed": 422,
+    "lev": 511,
+    "neohorse-jev-4b": 533,
+    "saracura-ptbr-4b": 453,
+    "pplx-decider-v1.3": 536,
+    "shisa-de-2": 481,
+    "rune-26b-a4b": 476,
+    "wald-26b-a4b": 496,
+    "synack-decide-26b-a4b": 462,
+    "bobcat-flash-1.2": 507,
+    "metask-jev-rain-12b": 465,
+    "elephant-1": 492,
+    "d3-flash": 490,
+    "standardone-8b": 435,
+    "clef-flash": 532,
+    "pplx-decider-flash-v1.2": 509,
+    "h2o-lightning-4b": 535,
+    "d1-3b": 516,
+    "laya-multilingual": 240,
+    "pplx-decider-flash-v1.3": 500
+   }
+  },
+  "belebele": {
+   "items": 635,
+   "correct": {
+    "martelo-1": 589,
+    "s5-nano": 573,
+    "decider-4b": 591,
+    "hopper-g": 583,
+    "jevk5": 592,
+    "jpt-4b": 586,
+    "kev-0.8b": 365,
+    "kev-4b": 473,
+    "laya-pt-es-typed": 208,
+    "lev": 581,
+    "neohorse-jev-4b": 463,
+    "saracura-ptbr-4b": 557,
+    "pplx-decider-v1.3": 617,
+    "shisa-de-2": 612,
+    "rune-26b-a4b": 608,
+    "wald-26b-a4b": 607,
+    "synack-decide-26b-a4b": 600,
+    "bobcat-flash-1.2": 606,
+    "metask-jev-rain-12b": 601,
+    "elephant-1": 611,
+    "d3-flash": 611,
+    "standardone-8b": 583,
+    "clef-flash": 595,
+    "pplx-decider-flash-v1.2": 602,
+    "h2o-lightning-4b": 589,
+    "d1-3b": 570,
+    "laya-multilingual": 214,
+    "pplx-decider-flash-v1.3": 602
+   }
+  }
+ },
+ "hosted_half": {
+  "hatebr": {
+   "items": 509,
+   "correct": {
+    "martelo-1": 454,
+    "jev": 464,
+    "d1-ultra": 405,
+    "gpt-6-luna": 463,
+    "gemini-decision-1": 428
+   }
+  },
+  "told_br": {
+   "items": 423,
+   "correct": {
+    "martelo-1": 321,
+    "jev": 308,
+    "d1-ultra": 317,
+    "gpt-6-luna": 324,
+    "gemini-decision-1": 333
+   }
+  },
+  "assin2_rte": {
+   "items": 848,
+   "correct": {
+    "martelo-1": 790,
+    "jev": 802,
+    "d1-ultra": 808,
+    "gpt-6-luna": 792,
+    "gemini-decision-1": 774
+   }
+  },
+  "assin2_sts": {
+   "items": 838,
+   "correct": {
+    "martelo-1": 566,
+    "jev": 440,
+    "d1-ultra": 535,
+    "gpt-6-luna": 542,
+    "gemini-decision-1": 586
+   }
+  },
+  "b2w": {
+   "items": 499,
+   "correct": {
+    "martelo-1": 263,
+    "jev": 249,
+    "d1-ultra": 273,
+    "gpt-6-luna": 210,
+    "gemini-decision-1": 250
+   }
+  },
+  "belebele": {
+   "items": 319,
+   "correct": {
+    "martelo-1": 296,
+    "jev": 308,
+    "d1-ultra": 308,
+    "gpt-6-luna": 303,
+    "gemini-decision-1": 307
+   }
+  },
+  "dou_body": {
+   "items": 749,
+   "correct": {
+    "martelo-1": 609,
+    "jev": 551,
+    "d1-ultra": 630,
+    "gpt-6-luna": 643,
+    "gemini-decision-1": 649
+   }
+  },
+  "dou_act_type": {
+   "items": 634,
+   "correct": {
+    "martelo-1": 374,
+    "jev": 344,
+    "d1-ultra": 442,
+    "gpt-6-luna": 437,
+    "gemini-decision-1": 465
+   }
+  },
+  "bp_ministry": {
+   "items": 740,
+   "correct": {
+    "martelo-1": 400,
+    "jev": 406,
+    "d1-ultra": 434,
+    "gpt-6-luna": 423,
+    "gemini-decision-1": 419
+   }
+  },
+  "bp_category": {
+   "items": 729,
+   "correct": {
+    "martelo-1": 494,
+    "jev": 515,
+    "d1-ultra": 509,
+    "gpt-6-luna": 506,
+    "gemini-decision-1": 519
+   }
+  },
+  "bbq_pt": {
+   "items": 772,
+   "correct": {
+    "martelo-1": 769,
+    "jev": 769,
+    "d1-ultra": 741,
+    "gpt-6-luna": 763,
+    "gemini-decision-1": 761
+   }
+  }
+ }
+}

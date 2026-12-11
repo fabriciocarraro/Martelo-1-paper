@@ -30,8 +30,12 @@ ELEVEN = ["hatebr", "told_br", "assin2_rte", "assin2_sts", "b2w", "belebele", "d
 GREEN, INK, GRAY = "#0A4A30", "#222222", "#8C8C8C"
 
 
+COUNTS = json.loads((INPUTS / "counts.json").read_text(encoding="utf-8"))["eleven"]
+
+
 def mean11(m):
-    return sum(ROWS[k][m] for k in ELEVEN) / len(ELEVEN)
+    """The mean over the 11 test sets of the exact accuracies (data/counts.json), as the tables take it."""
+    return sum(100 * COUNTS[k]["correct"][m] / COUNTS[k]["items"] for k in ELEVEN) / len(ELEVEN)
 
 
 FLOOR = 62.0   # Figure 2's axis; the models below it are named in a note

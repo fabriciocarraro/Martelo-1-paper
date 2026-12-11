@@ -92,6 +92,30 @@ def rows(part: str):
     return u.result()
 
 
+def counts(part: str):
+    """The exact counts every mean is taken over: each model's items and right answers on one part's test sets."""
+    u = Unit()
+    want = data.inputs("counts.json")["eleven"]
+    for model in data.inputs("card_data.json")["rows"]["hatebr"]:
+        fam = by_family(p for p in data.items(part, model) if not p["unsupported"])
+        for f in data.ELEVEN[part]:
+            e = want[data.ROW[f]]
+            u.same(f"count {data.ROW[f]} {model}", [len(fam[f]), sum(bool(p["correct"]) for p in fam[f])],
+                   [e["items"], e["correct"][model]], 2)
+    return u.result()
+
+
+def hosted_counts():
+    """The hosted half's counts: each is the only count of its set's items that rounds to the published percentage."""
+    u = Unit()
+    rows = data.inputs("card_data.json")["hosted_half"]["rows"]
+    for k, e in data.inputs("counts.json")["hosted_half"].items():
+        n = e["items"]
+        for s, c in e["correct"].items():
+            u.same(f"hosted half {k} {s}", [x for x in range(n + 1) if round(100 * x / n, 1) == rows[k][s]], [c])
+    return u.result()
+
+
 def class_test(model: str, part: str):
     """Martelo-1 minus one open model on one group of sets (Table 11)."""
     u = Unit()
@@ -277,6 +301,9 @@ def plan() -> list[tuple[str, str, tuple]]:
             units.append(("answers from the logits", "answers", (model, part)))
     for part in data.ELEVEN:
         units.append(("accuracy of every model on the 11 sets", "rows", (part,)))
+    for part in data.ELEVEN:
+        units.append(("the exact counts behind the means", "counts", (part,)))
+    units.append(("the exact counts behind the means", "hosted_counts", ()))
     for model, groups in data.inputs("class_tests_full.json").items():
         for part in groups:
             units.append(("Table 11's paired tests", "class_test", (model, part)))
