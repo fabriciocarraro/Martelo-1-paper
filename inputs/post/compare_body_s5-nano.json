@@ -1,0 +1,36 @@
+{
+ "families": [
+  "records/dou_body"
+ ],
+ "numerics": {
+  "items": 462,
+  "max_prob_diff": 0.8134054833973923,
+  "flips": 35,
+  "flip_rate": 0.07575757575757576
+ },
+ "numerics_gate_passed": false,
+ "skill_difference": {
+  "items": 462,
+  "families": 1,
+  "a": 0.8816964285714286,
+  "b": 0.8928571428571428,
+  "difference": 0.01116071428571419,
+  "ci95": [
+   -0.016006097560975707,
+   0.038871951219512146
+  ],
+  "per_family": {
+   "records/dou_body": {
+    "a": 0.8816964285714286,
+    "b": 0.8928571428571428,
+    "difference": 0.01116071428571419,
+    "ci95": [
+     -0.016006097560975707,
+     0.038871951219512146
+    ],
+    "items": 462
+   }
+  }
+ },
+ "clusters": "twin groups of data/generated/records_post/v1"
+}

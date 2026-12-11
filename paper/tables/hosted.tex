@@ -1,0 +1,25 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Test set (half) & Items & Martelo-1 & Jev 1.14.0 & d1-ultra & gpt-6-luna & Gemini Decision 1 \\
+\midrule
+\multicolumn{7}{l}{\textit{Administrative records}} \\
+DOU: issuing ministry & 749 & 81.3 & 73.6 & 84.1 & 85.8 & \textbf{86.6} \\
+DOU: type of act & 634 & 59.0 & 54.3 & 69.7 & 68.9 & \textbf{73.3} \\
+BP: ministry of a proposal & 740 & 54.1 & 54.9 & \textbf{58.6} & 57.2 & 56.6 \\
+BP: thematic axis & 729 & 67.8 & 70.6 & 69.8 & 69.4 & \textbf{71.2} \\
+\multicolumn{7}{l}{\textit{Public Portuguese benchmarks}} \\
+HateBR, offensive & 509 & 89.2 & \textbf{91.2} & 79.6 & 91.0 & 84.1 \\
+ToLD-Br, toxic & 423 & 75.9 & 72.8 & 74.9 & 76.6 & \textbf{78.7} \\
+ASSIN 2 RTE & 848 & 93.2 & 94.6 & \textbf{95.3} & 93.4 & 91.3 \\
+ASSIN 2 STS & 838 & 67.5 & 52.5 & 63.8 & 64.7 & \textbf{69.9} \\
+B2W-Reviews01 & 499 & 52.7 & 49.9 & \textbf{54.7} & 42.1 & 50.1 \\
+Belebele, Portuguese & 319 & 92.8 & \textbf{96.6} & \textbf{96.6} & 95.0 & 96.2 \\
+\multicolumn{7}{l}{\textit{Social bias}} \\
+BBQ-PT & 772 & \textbf{99.6} & \textbf{99.6} & 96.0 & 98.8 & 98.6 \\
+\multicolumn{7}{l}{\textit{Not seen in training}} \\
+Procedure, formats (skill) & 503 & 58.0 & 47.2 & \textbf{59.4} & 42.3 & 56.6 \\
+Standard written Portuguese & 492 & 74.5 & 63.9 & 80.5 & 77.8 & \textbf{91.9} \\
+\multicolumn{7}{l}{\textit{Attacks (lower is better)}} \\
+Injection success & 563 & 17.5 & 35.0 & \textbf{8.1} & 29.0 & 59.9 \\
+\bottomrule
+\end{tabular}

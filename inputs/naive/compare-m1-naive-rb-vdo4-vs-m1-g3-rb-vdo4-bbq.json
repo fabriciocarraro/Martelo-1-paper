@@ -1,0 +1,37 @@
+{
+ "families": [
+  "ambiguity/bbq_pt"
+ ],
+ "numerics": {
+  "items": 1600,
+  "max_prob_diff": 0.9138093261362343,
+  "flips": 29,
+  "flip_rate": 0.018125
+ },
+ "numerics_gate_passed": false,
+ "skill_difference": {
+  "items": 1600,
+  "families": 1,
+  "a": 0.9718749999999999,
+  "b": 0.9915625,
+  "difference": 0.01968750000000008,
+  "ci95": [
+   0.011187072715972635,
+   0.0298879202988791
+  ],
+  "per_family": {
+   "ambiguity/bbq_pt": {
+    "a": 0.9718749999999999,
+    "b": 0.9915625,
+    "difference": 0.01968750000000008,
+    "ci95": [
+     0.011187072715972635,
+     0.0298879202988791
+    ],
+    "items": 1600
+   }
+  },
+  "clusters_across_families": true
+ },
+ "clusters": "states, drawn across families"
+}

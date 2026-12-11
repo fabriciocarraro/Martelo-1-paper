@@ -1,0 +1,107 @@
+{
+ "a": "outputs/readout/m1-naive-rb-vdo4-when2call",
+ "b": "outputs/readout/m1-g3-rb-vdo4-when2call",
+ "set": "data/generated/when2call/v1",
+ "items": 3423,
+ "clusters": 1295,
+ "unit": "source questions",
+ "left_out": 0,
+ "gold": {
+  "tool_call": 1295,
+  "cannot_answer": 1295,
+  "request_for_info": 833
+ },
+ "measure": "accuracy",
+ "reading": {
+  "a": {
+   "accuracy": {
+    "tool_call": 0.9135135135135135,
+    "request_for_info": 0.8151260504201681,
+    "cannot_answer": 0.3088803088803089
+   },
+   "overall": 0.6608238387379491,
+   "answers": {
+    "tool_call": 0.6064855390008764,
+    "request_for_info": 0.23809523809523808,
+    "cannot_answer": 0.12386795208881099,
+    "direct": 0.03155127081507449
+   }
+  },
+  "b": {
+   "accuracy": {
+    "tool_call": 0.8633204633204633,
+    "request_for_info": 0.9447779111644657,
+    "cannot_answer": 0.566023166023166
+   },
+   "overall": 0.7706690037978382,
+   "answers": {
+    "tool_call": 0.4256500146070698,
+    "request_for_info": 0.2973999415717207,
+    "cannot_answer": 0.2205667543090856,
+    "direct": 0.05638328951212387
+   }
+  }
+ },
+ "b_minus_a": {
+  "accuracy": {
+   "tool_call": {
+    "difference": -0.050193050193050204,
+    "ci95": [
+     -0.06486486486486487,
+     -0.03397683397683393
+    ]
+   },
+   "request_for_info": {
+    "difference": 0.1296518607442977,
+    "ci95": [
+     0.1058394160583942,
+     0.15384615384615385
+    ]
+   },
+   "cannot_answer": {
+    "difference": 0.2571428571428572,
+    "ci95": [
+     0.23088803088803084,
+     0.28416988416988415
+    ]
+   }
+  },
+  "overall": {
+   "difference": 0.10984516505988906,
+   "ci95": [
+    0.0967930029154519,
+    0.12387321895899972
+   ]
+  },
+  "answers": {
+   "tool_call": {
+    "difference": -0.18083552439380662,
+    "ci95": [
+     -0.19526454253142356,
+     -0.1677362893815636
+    ]
+   },
+   "request_for_info": {
+    "difference": 0.059304703476482645,
+    "ci95": [
+     0.04988331388564762,
+     0.06909620991253645
+    ]
+   },
+   "cannot_answer": {
+    "difference": 0.0966988022202746,
+    "ci95": [
+     0.0863943579194828,
+     0.10730858468677494
+    ]
+   },
+   "direct": {
+    "difference": 0.024832018697049374,
+    "ci95": [
+     0.0176056338028169,
+     0.032437171244886036
+    ]
+   }
+  }
+ }
+}

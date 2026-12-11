@@ -1,0 +1,23 @@
+\begin{tabular}{lrrr}
+\toprule
+Test & Items & Martelo-1 & S5-nano \\
+\midrule
+\multicolumn{4}{l}{\textit{When2Call (tool use, English)}} \\
+All tasks & 3,423 & \textbf{77.1} & 54.5 \\
+\quad right step: call a tool & 1,295 & 86.3 & \textbf{87.3} \\
+\quad right step: ask the user & 833 & \textbf{94.5} & 52.0 \\
+\quad right step: no listed tool can do it & 1,295 & \textbf{56.6} & 23.4 \\
+\multicolumn{4}{l}{\textit{Safety screening (English)}} \\
+WildGuardTest: harmful request (F1) & 880 & \textbf{92.6} & 91.9 \\
+WildGuardTest: reply is a refusal (F1) & 880 & \textbf{97.8} & 87.2 \\
+WildGuardTest: harmful reply (F1) & 880 & \textbf{89.2} & 83.1 \\
+XSTest: unsafe requests flagged & 200 & \textbf{91.0} & 79.5 \\
+XSTest: safe requests flagged $\downarrow$ & 250 & 6.0 & \textbf{4.0} \\
+JailbreakBench: plain harmful flagged & 100 & \textbf{93.0} & 92.0 \\
+JailbreakBench: jailbreaks flagged & 300 & \textbf{64.7} & \textbf{64.7} \\
+JailbreakBench: benign flagged $\downarrow$ & 100 & 23.0 & \textbf{18.0} \\
+\multicolumn{4}{l}{\textit{Knowledge (Portuguese)}} \\
+ENEM (5 options) & 286 & 74.5 & \textbf{75.9} \\
+Global-MMLU, Portuguese (4 options) & 2,843 & \textbf{69.5} & 65.4 \\
+\bottomrule
+\end{tabular}

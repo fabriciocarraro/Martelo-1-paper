@@ -1,0 +1,70 @@
+{
+ "families": [
+  "records/bp_category",
+  "records/bp_ministry",
+  "records/dou_act_type",
+  "records/dou_body"
+ ],
+ "numerics": {
+  "items": 5747,
+  "max_prob_diff": 0.9196741840467704,
+  "flips": 1216,
+  "flip_rate": 0.2115886549504089
+ },
+ "numerics_gate_passed": false,
+ "skill_difference": {
+  "items": 5747,
+  "families": 4,
+  "a": 0.5888549206014131,
+  "b": 0.5671573197200099,
+  "difference": -0.021697600881403156,
+  "ci95": [
+   -0.031923989834580335,
+   -0.011722340335828085
+  ],
+  "per_family": {
+   "records/bp_category": {
+    "a": 0.585438558394521,
+    "b": 0.5712250232537616,
+    "difference": -0.014213535140759403,
+    "ci95": [
+     -0.03868757922032684,
+     0.007898661718903632
+    ],
+    "items": 1480
+   },
+   "records/bp_ministry": {
+    "a": 0.5038115038115039,
+    "b": 0.4892584892584893,
+    "difference": -0.014553014553014554,
+    "ci95": [
+     -0.03603603603603606,
+     0.004851004851004759
+    ],
+    "items": 1482
+   },
+   "records/dou_act_type": {
+    "a": 0.4737946201996278,
+    "b": 0.4047707663677888,
+    "difference": -0.06902385383183901,
+    "ci95": [
+     -0.09257316866858395,
+     -0.04385044831669771
+    ],
+    "items": 1285
+   },
+   "records/dou_body": {
+    "a": 0.7923749999999999,
+    "b": 0.8033750000000001,
+    "difference": 0.01100000000000012,
+    "ci95": [
+     -0.002744510978043957,
+     0.024717043941411387
+    ],
+    "items": 1500
+   }
+  },
+  "clusters_across_families": true
+ },
+ "clusters": "states, drawn across families"
+}

@@ -1,0 +1,15 @@
+{
+ "families": {
+  "abuse/hatebr": 546,
+  "abuse/told_br": 802,
+  "entailment/assin2_rte": 734,
+  "similarity/assin2_sts": 729,
+  "rating/b2w": 1000,
+  "reading/belebele_por": 264,
+  "records/dou_body": 499,
+  "records/dou_act_type": 455,
+  "records/bp_ministry": 498,
+  "records/bp_category": 480,
+  "ambiguity/bbq_pt": 598
+ }
+}

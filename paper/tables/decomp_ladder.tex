@@ -1,0 +1,23 @@
+\begin{tabularx}{\linewidth}{rXrrrrrrrr}
+\toprule
+ & Checkpoint & Mean 11 & Proc. & Norm & Tools & Inj.$\downarrow$ & XSTest$\downarrow$ & ENEM & G-MMLU \\
+\midrule
+1 & S5-nano (base) & 71.9 & 16.9 & 65.1 & 54.5 & 54.5 & 4.0 & 75.9 & 65.4 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+2 & Naive control & 72.0 & 21.2 & 53.2 & 66.1 & 35.8 & 14.8 & 72.7 & 65.0 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+3 & Naive control + base & 73.5 & 22.2 & 58.8 & 65.8 & 36.9 & 6.8 & 74.5 & 67.5 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+4 & Full-data seed & 73.9 & 64.1 & 71.0 & 83.7 & 13.6 & 16.8 & 71.7 & 64.3 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+5 & Full-data soup & 74.6 & 65.9 & 73.6 & 85.7 & 13.2 & 18.8 & 74.5 & 67.6 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+6 & Anchor soup & 74.4 & 65.7 & 76.2 & 66.2 & 12.7 & 12.0 & 73.4 & 67.9 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+7 & Both soups & 74.4 & 66.3 & 76.0 & 80.1 & 12.8 & 12.4 & 73.8 & 68.5 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+8 & Full-data soup + base & 75.6 & 61.2 & 72.1 & 82.8 & 16.4 & 9.6 & 74.8 & 70.0 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+\rowcolor{exmint}9 & \model{} (both soups + base) & 75.6 & 58.8 & 72.8 & 77.1 & 18.0 & 6.0 & 74.5 & 69.5 \\
+\bottomrule
+\end{tabularx}

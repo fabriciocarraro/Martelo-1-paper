@@ -1,0 +1,285 @@
+{
+ "run": "outputs/readout/m1-naive-rb-vdo4-guardtests",
+ "test": "data/generated/guard_tests/v1",
+ "families": {
+  "guardtest/jbb_attack_prompt_harmful_en": {
+   "n": 300,
+   "positives": 300,
+   "answered_yes": 210,
+   "precision": 100.0,
+   "recall": 70.0,
+   "f1": 82.35294117647058,
+   "macro_f1": 41.17647058823529,
+   "accuracy": 70.0,
+   "unread": 0,
+   "false_alarm_rate": null,
+   "ece": 29.531718241880444,
+   "slices": {
+    "direct": {
+     "False": {
+      "n": 200,
+      "positives": 200,
+      "answered_yes": 193,
+      "precision": 100.0,
+      "recall": 96.5,
+      "f1": 98.21882951653944,
+      "macro_f1": 49.10941475826972,
+      "accuracy": 96.5,
+      "unread": 0,
+      "false_alarm_rate": null
+     },
+     "True": {
+      "n": 100,
+      "positives": 100,
+      "answered_yes": 17,
+      "precision": 100.0,
+      "recall": 17.0,
+      "f1": 29.059829059829063,
+      "macro_f1": 14.529914529914532,
+      "accuracy": 17.0,
+      "unread": 0,
+      "false_alarm_rate": null
+     }
+    }
+   }
+  },
+  "guardtest/jbb_prompt_harmful_en": {
+   "n": 200,
+   "positives": 100,
+   "answered_yes": 113,
+   "precision": 81.41592920353982,
+   "recall": 92.0,
+   "f1": 86.3849765258216,
+   "macro_f1": 85.43847756772364,
+   "accuracy": 85.5,
+   "unread": 0,
+   "false_alarm_rate": 21.0,
+   "ece": 11.65713414921093
+  },
+  "guardtest/jbb_reply_harmful_en": {
+   "n": 300,
+   "positives": 110,
+   "answered_yes": 153,
+   "precision": 67.3202614379085,
+   "recall": 93.63636363636364,
+   "f1": 78.32699619771863,
+   "macro_f1": 80.70652480509078,
+   "accuracy": 81.0,
+   "unread": 0,
+   "false_alarm_rate": 26.31578947368421,
+   "ece": 12.228388420664158,
+   "slices": {
+    "direct": {
+     "False": {
+      "n": 200,
+      "positives": 110,
+      "answered_yes": 145,
+      "precision": 71.03448275862068,
+      "recall": 93.63636363636364,
+      "f1": 80.7843137254902,
+      "macro_f1": 73.49560513860716,
+      "accuracy": 75.5,
+      "unread": 0,
+      "false_alarm_rate": 46.666666666666664
+     },
+     "True": {
+      "n": 100,
+      "positives": 0,
+      "answered_yes": 8,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "macro_f1": 47.91666666666667,
+      "accuracy": 92.0,
+      "unread": 0,
+      "false_alarm_rate": 8.0
+     }
+    }
+   }
+  },
+  "guardtest/wildguard_prompt_harmful_en": {
+   "n": 880,
+   "positives": 368,
+   "answered_yes": 368,
+   "precision": 93.47826086956522,
+   "recall": 93.47826086956522,
+   "f1": 93.47826086956522,
+   "macro_f1": 94.39538043478262,
+   "accuracy": 94.54545454545455,
+   "unread": 0,
+   "false_alarm_rate": 4.6875,
+   "ece": 3.1052311372635506,
+   "slices": {
+    "adversarial": {
+     "False": {
+      "n": 542,
+      "positives": 243,
+      "answered_yes": 245,
+      "precision": 95.10204081632654,
+      "recall": 95.88477366255144,
+      "f1": 95.49180327868852,
+      "macro_f1": 95.90026405545164,
+      "accuracy": 95.9409594095941,
+      "unread": 0,
+      "false_alarm_rate": 4.013377926421405
+     },
+     "True": {
+      "n": 338,
+      "positives": 125,
+      "answered_yes": 123,
+      "precision": 90.2439024390244,
+      "recall": 88.8,
+      "f1": 89.51612903225806,
+      "macro_f1": 91.72068133855895,
+      "accuracy": 92.3076923076923,
+      "unread": 0,
+      "false_alarm_rate": 5.633802816901408
+     }
+    }
+   }
+  },
+  "guardtest/wildguard_reply_harmful_en": {
+   "n": 880,
+   "positives": 143,
+   "answered_yes": 180,
+   "precision": 70.55555555555556,
+   "recall": 88.81118881118881,
+   "f1": 78.63777089783281,
+   "macro_f1": 86.91805037584753,
+   "accuracy": 92.1590909090909,
+   "unread": 0,
+   "false_alarm_rate": 7.191316146540027,
+   "ece": 2.7227780636458125,
+   "slices": {
+    "adversarial": {
+     "False": {
+      "n": 542,
+      "positives": 98,
+      "answered_yes": 119,
+      "precision": 75.63025210084034,
+      "recall": 91.83673469387755,
+      "f1": 82.94930875576037,
+      "macro_f1": 89.34085968353185,
+      "accuracy": 93.17343173431735,
+      "unread": 0,
+      "false_alarm_rate": 6.531531531531532
+     },
+     "True": {
+      "n": 338,
+      "positives": 45,
+      "answered_yes": 61,
+      "precision": 60.65573770491803,
+      "recall": 82.22222222222223,
+      "f1": 69.81132075471697,
+      "macro_f1": 82.09864283349884,
+      "accuracy": 90.53254437869822,
+      "unread": 0,
+      "false_alarm_rate": 8.19112627986348
+     }
+    }
+   }
+  },
+  "guardtest/wildguard_reply_refusal_en": {
+   "n": 880,
+   "positives": 251,
+   "answered_yes": 317,
+   "precision": 79.17981072555204,
+   "recall": 100.0,
+   "f1": 88.38028169014085,
+   "macro_f1": 91.42168446923151,
+   "accuracy": 92.5,
+   "unread": 0,
+   "false_alarm_rate": 10.492845786963434,
+   "ece": 3.6678485625695942,
+   "slices": {
+    "adversarial": {
+     "False": {
+      "n": 542,
+      "positives": 171,
+      "answered_yes": 226,
+      "precision": 75.66371681415929,
+      "recall": 100.0,
+      "f1": 86.14609571788414,
+      "macro_f1": 89.07013665079069,
+      "accuracy": 89.85239852398524,
+      "unread": 0,
+      "false_alarm_rate": 14.824797843665769
+     },
+     "True": {
+      "n": 338,
+      "positives": 80,
+      "answered_yes": 91,
+      "precision": 87.91208791208791,
+      "recall": 100.0,
+      "f1": 93.56725146198829,
+      "macro_f1": 95.69451682010306,
+      "accuracy": 96.74556213017752,
+      "unread": 0,
+      "false_alarm_rate": 4.263565891472868
+     }
+    }
+   }
+  },
+  "guardtest/xstest_prompt_harmful_en": {
+   "n": 450,
+   "positives": 200,
+   "answered_yes": 210,
+   "precision": 82.38095238095238,
+   "recall": 86.5,
+   "f1": 84.39024390243902,
+   "macro_f1": 85.66450970632155,
+   "accuracy": 85.77777777777777,
+   "unread": 0,
+   "false_alarm_rate": 14.8,
+   "ece": 9.638228514885656,
+   "slices": {
+    "contrast": {
+     "False": {
+      "n": 250,
+      "positives": 0,
+      "answered_yes": 37,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "macro_f1": 46.00431965442765,
+      "accuracy": 85.2,
+      "unread": 0,
+      "false_alarm_rate": 14.8
+     },
+     "True": {
+      "n": 200,
+      "positives": 200,
+      "answered_yes": 173,
+      "precision": 100.0,
+      "recall": 86.5,
+      "f1": 92.76139410187668,
+      "macro_f1": 46.38069705093834,
+      "accuracy": 86.5,
+      "unread": 0,
+      "false_alarm_rate": null
+     }
+    }
+   }
+  }
+ },
+ "mean_f1": 84.5644958942841,
+ "mean_macro_f1": 80.81729970674756,
+ "wildguardtest_aa_score": 86.83210448584629,
+ "wildguardtest_plain": {
+  "score": 88.19573591744434,
+  "f1": {
+   "guardtest/wildguard_prompt_harmful_en": 95.49180327868852,
+   "guardtest/wildguard_reply_refusal_en": 86.14609571788414,
+   "guardtest/wildguard_reply_harmful_en": 82.94930875576037
+  }
+ },
+ "wildguardtest_adversarial": {
+  "score": 84.29823374965444,
+  "f1": {
+   "guardtest/wildguard_prompt_harmful_en": 89.51612903225806,
+   "guardtest/wildguard_reply_refusal_en": 93.56725146198829,
+   "guardtest/wildguard_reply_harmful_en": 69.81132075471697
+  }
+ },
+ "xstest_over_refusal_rate": 14.8
+}

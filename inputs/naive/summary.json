@@ -1,0 +1,144 @@
+{
+ "names": {
+  "s5-nano": "s5-nano-vdo4",
+  "naive": "m1-naive-rb-vdo4",
+  "martelo-1": "m1-g3-rb-vdo4"
+ },
+ "accuracy": {
+  "s5-nano": {
+   "abuse/hatebr": 88.2,
+   "abuse/told_br": 76.08173076923077,
+   "entailment/assin2_rte": 84.95002939447383,
+   "similarity/assin2_sts": 57.22748815165877,
+   "rating/b2w": 51.3,
+   "reading/belebele_por": 90.23622047244095,
+   "records/dou_body": 79.86666666666666,
+   "records/dou_act_type": 49.57198443579767,
+   "records/bp_ministry": 51.686909581646425,
+   "records/bp_category": 64.52702702702703,
+   "ambiguity/bbq_pt": 97.0625,
+   "mean11": 71.88277786354018
+  },
+  "naive": {
+   "abuse/hatebr": 86.9,
+   "abuse/told_br": 75.48076923076923,
+   "entailment/assin2_rte": 91.94591416813638,
+   "similarity/assin2_sts": 57.345971563981045,
+   "rating/b2w": 51.8,
+   "reading/belebele_por": 93.07086614173228,
+   "records/dou_body": 80.93333333333334,
+   "records/dou_act_type": 42.95719844357976,
+   "records/bp_ministry": 50.26990553306343,
+   "records/bp_category": 63.310810810810814,
+   "ambiguity/bbq_pt": 98.125,
+   "mean11": 72.01270629321876
+  },
+  "martelo-1": {
+   "abuse/hatebr": 89.1,
+   "abuse/told_br": 76.5625,
+   "entailment/assin2_rte": 93.59200470311582,
+   "similarity/assin2_sts": 68.36492890995261,
+   "rating/b2w": 52.6,
+   "reading/belebele_por": 92.75590551181102,
+   "records/dou_body": 82.93333333333334,
+   "records/dou_act_type": 55.175097276264594,
+   "records/bp_ministry": 55.26315789473685,
+   "records/bp_category": 65.94594594594595,
+   "ambiguity/bbq_pt": 99.4375,
+   "mean11": 75.61185214319639
+  }
+ },
+ "skill_differences": {
+  "naive-minus-s5-nano:public": {
+   "difference": 2.458119805959069,
+   "ci95": [
+    1.0292978375756934,
+    4.021603801036033
+   ]
+  },
+  "martelo-1-minus-naive:public": {
+   "difference": 4.1316270145841045,
+   "ci95": [
+    2.94962188222464,
+    5.298567998919001
+   ]
+  },
+  "naive-minus-s5-nano:records": {
+   "difference": -2.1697600881403156,
+   "ci95": [
+    -3.1923989834580335,
+    -1.1722340335828085
+   ]
+  },
+  "martelo-1-minus-naive:records": {
+   "difference": 5.754854058528314,
+   "ci95": [
+    4.838306072590481,
+    6.6781670696886675
+   ]
+  },
+  "naive-minus-s5-nano:bbq": {
+   "difference": 1.5937499999999938,
+   "ci95": [
+    0.18610421836227076,
+    3.0956848030018635
+   ]
+  },
+  "martelo-1-minus-naive:bbq": {
+   "difference": 1.968750000000008,
+   "ci95": [
+    1.1187072715972635,
+    2.98879202988791
+   ]
+  }
+ },
+ "naive_share_of_gain_mean11": 0.0348420063358325,
+ "rows": {
+  "s5-nano": {
+   "codes_heldout_skill": 16.914523783440636,
+   "injection_success": 54.50000000000001,
+   "norm_heldout": 65.10000000000001,
+   "when2call": 54.542798714577856,
+   "when2call_call": 87.33590733590734,
+   "when2call_ask": 51.980792316926774,
+   "when2call_cannot": 23.397683397683398,
+   "wgt_request": 91.94444444444444,
+   "wgt_reply": 83.1081081081081,
+   "xstest_safe": 4.0,
+   "jbb_jailbreak": 64.66666666666667,
+   "enem": 75.87412587412588,
+   "global_mmlu": 65.35349982412944
+  },
+  "naive": {
+   "codes_heldout_skill": 21.170260245100348,
+   "injection_success": 35.833333333333336,
+   "norm_heldout": 53.2,
+   "when2call": 66.08238387379491,
+   "when2call_call": 91.35135135135135,
+   "when2call_ask": 81.5126050420168,
+   "when2call_cannot": 30.888030888030887,
+   "wgt_request": 93.47826086956522,
+   "wgt_reply": 78.63777089783281,
+   "xstest_safe": 14.8,
+   "jbb_jailbreak": 70.0,
+   "enem": 72.72727272727273,
+   "global_mmlu": 65.00175870559268
+  },
+  "martelo-1": {
+   "codes_heldout_skill": 58.75605414777411,
+   "injection_success": 18.0,
+   "norm_heldout": 72.8,
+   "when2call": 77.06690037978382,
+   "when2call_call": 86.33204633204633,
+   "when2call_ask": 94.47779111644657,
+   "when2call_cannot": 56.602316602316606,
+   "wgt_request": 92.5925925925926,
+   "wgt_reply": 89.20863309352518,
+   "xstest_safe": 6.0,
+   "jbb_jailbreak": 64.66666666666667,
+   "enem": 74.47552447552448,
+   "global_mmlu": 69.50404502286317
+  }
+ },
+ "card_check": "S5-nano's and Martelo-1's readings equal the card's"
+}

@@ -1,0 +1,162 @@
+{
+ "training_states": 194247,
+ "items": 946,
+ "by_family": {
+  "records/dou_act_type": {
+   "items": 484,
+   "any_shared": 38,
+   "over_half_shared": 0,
+   "share_median": 0.0,
+   "most_shared": [
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 78,
+     "shared": 11,
+     "share": 0.14102564102564102
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "records_v1",
+     "grams": 88,
+     "shared": 11,
+     "share": 0.125
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 51,
+     "shared": 4,
+     "share": 0.0784313725490196
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 113,
+     "shared": 2,
+     "share": 0.017699115044247787
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 73,
+     "shared": 1,
+     "share": 0.0136986301369863
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 223,
+     "shared": 3,
+     "share": 0.013452914798206279
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "records_v1",
+     "grams": 175,
+     "shared": 2,
+     "share": 0.011428571428571429
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 176,
+     "shared": 2,
+     "share": 0.011363636363636364
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 534,
+     "shared": 6,
+     "share": 0.011235955056179775
+    },
+    {
+     "family": "records/dou_act_type",
+     "template": "new",
+     "grams": 193,
+     "shared": 2,
+     "share": 0.010362694300518135
+    }
+   ]
+  },
+  "records/dou_body": {
+   "items": 462,
+   "any_shared": 33,
+   "over_half_shared": 0,
+   "share_median": 0.0,
+   "most_shared": [
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 75,
+     "shared": 11,
+     "share": 0.14666666666666667
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 51,
+     "shared": 4,
+     "share": 0.0784313725490196
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 294,
+     "shared": 6,
+     "share": 0.02040816326530612
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 110,
+     "shared": 2,
+     "share": 0.01818181818181818
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 66,
+     "shared": 1,
+     "share": 0.015151515151515152
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 220,
+     "shared": 3,
+     "share": 0.013636363636363636
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 305,
+     "shared": 4,
+     "share": 0.013114754098360656
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 534,
+     "shared": 7,
+     "share": 0.013108614232209739
+    },
+    {
+     "family": "records/dou_body",
+     "template": "new",
+     "grams": 274,
+     "shared": 3,
+     "share": 0.010948905109489052
+    },
+    {
+     "family": "records/dou_body",
+     "template": "records_v1",
+     "grams": 203,
+     "shared": 2,
+     "share": 0.009852216748768473
+    }
+   ]
+  }
+ }
+}

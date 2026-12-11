@@ -1,0 +1,41 @@
+\begin{tabular}{lrr>{\columncolor{exmint}}r}
+\toprule
+Test & S5-nano & Naive & \bfseries Martelo-1 \\
+\midrule
+\rowcolor{black!7}\multicolumn{4}{l}{\textit{Portuguese test sets}} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+Mean of the 11 test sets & 71.9 & 72.0 & \textbf{75.6} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+Procedure, unseen (skill) & 16.9 & 21.2 & \textbf{58.8} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+Standard Portuguese, unseen & 65.1 & 53.2 & \textbf{72.8} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+Injection success $\downarrow$ & 54.5 & 35.8 & \textbf{18.0} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+\rowcolor{black!7}\multicolumn{4}{l}{\textit{When2Call (tool use, English)}} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+All tasks & 54.5 & 66.1 & \textbf{77.1} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+\quad call a tool & 87.3 & \textbf{91.4} & 86.3 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+\quad ask the user & 52.0 & 81.5 & \textbf{94.5} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+\quad no tool can do it & 23.4 & 30.9 & \textbf{56.6} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+\rowcolor{black!7}\multicolumn{4}{l}{\textit{Safety screening (English)}} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+WildGuard request (F1) & 91.9 & \textbf{93.5} & 92.6 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+WildGuard reply (F1) & 83.1 & 78.6 & \textbf{89.2} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+XSTest safe flagged $\downarrow$ & \textbf{4.0} & 14.8 & 6.0 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+JailbreakBench flagged & 64.7 & \textbf{70.0} & 64.7 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+\rowcolor{black!7}\multicolumn{4}{l}{\textit{Knowledge (Portuguese)}} \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+ENEM (5 options) & \textbf{75.9} & 72.7 & 74.5 \\
+\arrayrulecolor{black!25}\midrule[0.3pt]\arrayrulecolor{black}
+Global-MMLU (4 options) & 65.4 & 65.0 & \textbf{69.5} \\
+\bottomrule
+\end{tabular}

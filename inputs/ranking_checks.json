@@ -1,0 +1,193 @@
+{
+ "models": {
+  "martelo-1": {
+   "run": "m1-g3-rb-vdo4",
+   "served_temperatures": {
+    "choice": 1.3907232396733429,
+    "noul": 2.1431502305422274,
+    "score": 1.3447778557498002
+   },
+   "accuracy": {
+    "set": {
+     "abuse/hatebr": 89.1,
+     "abuse/told_br": 76.562,
+     "entailment/assin2_rte": 93.592,
+     "similarity/assin2_sts": 68.365,
+     "rating/b2w": 52.6,
+     "reading/belebele_por": 92.756,
+     "records/dou_body": 82.933,
+     "records/dou_act_type": 55.175,
+     "records/bp_ministry": 55.263,
+     "records/bp_category": 65.946,
+     "ambiguity/bbq_pt": 99.438
+    },
+    "served": {
+     "abuse/hatebr": 89.1,
+     "abuse/told_br": 76.562,
+     "entailment/assin2_rte": 93.592,
+     "similarity/assin2_sts": 68.246,
+     "rating/b2w": 52.6,
+     "reading/belebele_por": 92.756,
+     "records/dou_body": 82.933,
+     "records/dou_act_type": 55.175,
+     "records/bp_ministry": 55.263,
+     "records/bp_category": 66.081,
+     "ambiguity/bbq_pt": 99.438
+    },
+    "one": {
+     "abuse/hatebr": 89.1,
+     "abuse/told_br": 76.562,
+     "entailment/assin2_rte": 93.592,
+     "similarity/assin2_sts": 66.114,
+     "rating/b2w": 52.6,
+     "reading/belebele_por": 92.913,
+     "records/dou_body": 82.933,
+     "records/dou_act_type": 55.175,
+     "records/bp_ministry": 55.263,
+     "records/bp_category": 66.149,
+     "ambiguity/bbq_pt": 99.438
+    }
+   },
+   "mean": {
+    "set": 75.612,
+    "served": 75.613,
+    "one": 75.44
+   }
+  },
+  "s5-nano": {
+   "run": "s5-nano-vdo4",
+   "served_temperatures": {
+    "choice": 1.3907232396733429,
+    "noul": 2.1431502305422274,
+    "score": 1.3447778557498002
+   },
+   "accuracy": {
+    "set": {
+     "abuse/hatebr": 88.2,
+     "abuse/told_br": 76.082,
+     "entailment/assin2_rte": 84.95,
+     "similarity/assin2_sts": 57.227,
+     "rating/b2w": 51.3,
+     "reading/belebele_por": 90.236,
+     "records/dou_body": 79.867,
+     "records/dou_act_type": 49.572,
+     "records/bp_ministry": 51.687,
+     "records/bp_category": 64.527,
+     "ambiguity/bbq_pt": 97.062
+    },
+    "served": {
+     "abuse/hatebr": 88.2,
+     "abuse/told_br": 76.082,
+     "entailment/assin2_rte": 84.95,
+     "similarity/assin2_sts": 54.147,
+     "rating/b2w": 46.9,
+     "reading/belebele_por": 90.394,
+     "records/dou_body": 79.867,
+     "records/dou_act_type": 49.805,
+     "records/bp_ministry": 51.687,
+     "records/bp_category": 64.527,
+     "ambiguity/bbq_pt": 96.938
+    },
+    "one": {
+     "abuse/hatebr": 88.2,
+     "abuse/told_br": 76.082,
+     "entailment/assin2_rte": 84.95,
+     "similarity/assin2_sts": 53.969,
+     "rating/b2w": 46.4,
+     "reading/belebele_por": 90.394,
+     "records/dou_body": 79.867,
+     "records/dou_act_type": 50.039,
+     "records/bp_ministry": 51.687,
+     "records/bp_category": 64.73,
+     "ambiguity/bbq_pt": 96.938
+    }
+   },
+   "mean": {
+    "set": 71.883,
+    "served": 71.227,
+    "one": 71.205
+   }
+  },
+  "pplx-decider-v1.3": {
+   "accuracy": {
+    "abuse/hatebr": 88.8,
+    "abuse/told_br": 74.399,
+    "entailment/assin2_rte": 94.18,
+    "similarity/assin2_sts": 66.884,
+    "rating/b2w": 53.6,
+    "reading/belebele_por": 97.165,
+    "records/dou_body": 81.267,
+    "records/dou_act_type": 67.237,
+    "records/bp_ministry": 55.533,
+    "records/bp_category": 68.986,
+    "ambiguity/bbq_pt": 98.438
+   },
+   "mean": 76.954,
+   "martelo_minus_model": {
+    "difference": -1.342,
+    "ci95": [
+     -1.903,
+     -0.743
+    ],
+    "items": 14203,
+    "draws": 1000,
+    "seed": 0,
+    "across_families": true
+   }
+  },
+  "shisa-de-2": {
+   "accuracy": {
+    "abuse/hatebr": 86.2,
+    "abuse/told_br": 74.88,
+    "entailment/assin2_rte": 93.004,
+    "similarity/assin2_sts": 63.566,
+    "rating/b2w": 48.1,
+    "reading/belebele_por": 96.378,
+    "records/dou_body": 81.0,
+    "records/dou_act_type": 58.833,
+    "records/bp_ministry": 55.601,
+    "records/bp_category": 67.703,
+    "ambiguity/bbq_pt": 99.625
+   },
+   "mean": 74.99,
+   "martelo_minus_model": {
+    "difference": 0.622,
+    "ci95": [
+     0.06,
+     1.245
+    ],
+    "items": 14203,
+    "draws": 1000,
+    "seed": 0,
+    "across_families": true
+   }
+  },
+  "bobcat-flash-1.2": {
+   "accuracy": {
+    "abuse/hatebr": 85.9,
+    "abuse/told_br": 75.24,
+    "entailment/assin2_rte": 92.475,
+    "similarity/assin2_sts": 63.626,
+    "rating/b2w": 50.7,
+    "reading/belebele_por": 95.433,
+    "records/dou_body": 78.8,
+    "records/dou_act_type": 54.63,
+    "records/bp_ministry": 57.625,
+    "records/bp_category": 67.432,
+    "ambiguity/bbq_pt": 99.688
+   },
+   "mean": 74.686,
+   "martelo_minus_model": {
+    "difference": 0.926,
+    "ci95": [
+     0.364,
+     1.524
+    ],
+    "items": 14203,
+    "draws": 1000,
+    "seed": 0,
+    "across_families": true
+   }
+  }
+ }
+}

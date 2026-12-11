@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "new_scan": {
+   "acts": 7874,
+   "an old act's whole text": 592
+  },
+  "templates": {
+   "trained": 4141,
+   "training side": 1590
+  }
+ },
+ "families": {
+  "records/dou_body": {
+   "test": {
+    "items": 462,
+    "templates": {
+     "new": 259
+    }
+   }
+  },
+  "records/dou_act_type": {
+   "test": {
+    "items": 484,
+    "templates": {
+     "new": 276
+    }
+   }
+  }
+ }
+}

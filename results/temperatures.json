@@ -1,0 +1,115 @@
+{
+ "martelo-1": {
+  "public": {
+   "family_temperatures": {
+    "abuse/hatebr": 1.861117891259404,
+    "abuse/told_br": 2.8295103107426027,
+    "entailment/assin2_rte": 1.6188841445210644,
+    "rating/b2w": 1.343553595126604,
+    "reading/belebele_por": 1.9007618864299982,
+    "similarity/assin2_sts": 1.3754013622539105
+   },
+   "type_temperatures": {
+    "noul": 2.14359050252918,
+    "score": 1.357857210425559,
+    "choice": 1.9007618864299982
+   }
+  },
+  "records": {
+   "family_temperatures": {
+    "records/bp_category": 1.955382948019724,
+    "records/bp_ministry": 2.1538170740147637,
+    "records/dou_act_type": 1.2999215092457055,
+    "records/dou_body": 1.3480113837973773
+   },
+   "type_temperatures": {
+    "choice": 1.6323046721579855
+   }
+  },
+  "bbq": {
+   "family_temperatures": {
+    "ambiguity/bbq_pt": 1.4553913715458195
+   },
+   "type_temperatures": {
+    "choice": 1.4553913715458195
+   }
+  },
+  "knowledge": {
+   "family_temperatures": {
+    "knowledge/enem_br": 0.9944249374503005,
+    "knowledge/global_mmlu_pt": 1.653751701157805
+   },
+   "type_temperatures": {
+    "choice": 1.4709065767330713
+   }
+  },
+  "november": {
+   "family_temperatures": {
+    "records/dou_act_type": 1.2999215092457055,
+    "records/dou_body": 1.3480113837973773
+   },
+   "type_temperatures": {
+    "choice": 1.6323046721579855
+   }
+  }
+ },
+ "s5-nano": {
+  "public": {
+   "family_temperatures": {
+    "abuse/hatebr": 2.3542153360534654,
+    "abuse/told_br": 5.908584500740032,
+    "entailment/assin2_rte": 3.171201459124405,
+    "rating/b2w": 3.8897993818452807,
+    "reading/belebele_por": 3.376727698407395,
+    "similarity/assin2_sts": 4.560321727899389
+   },
+   "type_temperatures": {
+    "noul": 4.067786666396513,
+    "score": 4.169907914271176,
+    "choice": 3.376727698407395
+   }
+  },
+  "records": {
+   "family_temperatures": {
+    "records/bp_category": 3.668334334789285,
+    "records/bp_ministry": 3.7290270645614245,
+    "records/dou_act_type": 2.5032914638059007,
+    "records/dou_body": 2.354159362015284
+   },
+   "type_temperatures": {
+    "choice": 2.976743847507205
+   }
+  },
+  "bbq": {
+   "family_temperatures": {
+    "ambiguity/bbq_pt": 2.1393435027492282
+   },
+   "type_temperatures": {
+    "choice": 2.1393435027492282
+   }
+  },
+  "knowledge": {
+   "family_temperatures": {
+    "knowledge/enem_br": 1.7985144599644884,
+    "knowledge/global_mmlu_pt": 3.1670394900443073
+   },
+   "type_temperatures": {
+    "choice": 2.8609252296847405
+   }
+  },
+  "november": {
+   "family_temperatures": {
+    "records/dou_act_type": 2.5032914638059007,
+    "records/dou_body": 2.354159362015284
+   },
+   "type_temperatures": {
+    "choice": 2.976743847507205
+   }
+  }
+ },
+ "served": {
+  "choice": 1.3907232396733429,
+  "noul": 2.1431502305422274,
+  "score": 1.3447778557498002
+ }
+}

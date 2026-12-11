@@ -1,0 +1,47 @@
+{
+ "families": [
+  "knowledge/enem_br",
+  "knowledge/global_mmlu_pt"
+ ],
+ "numerics": {
+  "items": 3129,
+  "max_prob_diff": 0.864070362922408,
+  "flips": 627,
+  "flip_rate": 0.20038350910834132
+ },
+ "numerics_gate_passed": false,
+ "skill_difference": {
+  "items": 3129,
+  "families": 2,
+  "a": 0.6182366188741497,
+  "b": 0.6371656614577825,
+  "difference": 0.018929042583632816,
+  "ci95": [
+   -0.0038648748624118268,
+   0.04357468834621736
+  ],
+  "per_family": {
+   "knowledge/enem_br": {
+    "a": 0.6984265734265734,
+    "b": 0.680944055944056,
+    "difference": -0.01748251748251739,
+    "ci95": [
+     -0.06118881118881114,
+     0.021853146853146876
+    ],
+    "items": 286
+   },
+   "knowledge/global_mmlu_pt": {
+    "a": 0.538046664321726,
+    "b": 0.5933872669715089,
+    "difference": 0.05534060264978291,
+    "ci95": [
+     0.03523608174770965,
+     0.07456911712979242
+    ],
+    "items": 2843
+   }
+  }
+ },
+ "clusters": "states"
+}

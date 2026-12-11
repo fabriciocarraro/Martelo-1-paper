@@ -1,0 +1,1587 @@
+{
+ "total_train_items": 214778,
+ "langs": {
+  "pt": 192211,
+  "en": 22567
+ },
+ "families": {
+  "procedure/deadline_date_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "procedure/deadline_expired_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "procedure/working_day_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "procedure/age_on_date_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "procedure/income_per_capita_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "procedure/documents_complete_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "procedure/fee_discount_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "procedure/which_channel_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "format/date_valid_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1500
+   }
+  },
+  "entity/lener_br": {
+   "label_source": "human",
+   "train": {
+    "items": 1978
+   }
+  },
+  "topic/wikipedia_br": {
+   "label_source": "human",
+   "train": {
+    "items": 3060
+   }
+  },
+  "routing/geo.bairro_ra_rio_br": {
+   "label_source": "code",
+   "train": {
+    "items": 300
+   }
+  },
+  "routing/geo.bairro_regional_bh_br": {
+   "label_source": "code",
+   "train": {
+    "items": 405
+   }
+  },
+  "routing/geo.cep_state_br": {
+   "label_source": "code",
+   "train": {
+    "items": 810
+   }
+  },
+  "routing/geo.distrito_subprefeitura_sp_br": {
+   "label_source": "code",
+   "train": {
+    "items": 288
+   }
+  },
+  "routing/geo.municipality_region_br": {
+   "label_source": "code",
+   "train": {
+    "items": 700
+   }
+  },
+  "routing/geo.municipality_state_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1248
+   }
+  },
+  "language/choice_agreement_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "language/choice_confusable_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "language/choice_crase_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "language/choice_porque_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "language/choice_regencia_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "language/choice_spelling_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "language/crase_br": {
+   "label_source": "code",
+   "train": {
+    "items": 2000
+   }
+  },
+  "language/ha_a_br": {
+   "label_source": "code",
+   "train": {
+    "items": 2000
+   }
+  },
+  "language/misspelling_br": {
+   "label_source": "code",
+   "train": {
+    "items": 2000
+   }
+  },
+  "reading/text_gaps_br": {
+   "label_source": "code",
+   "train": {
+    "items": 3001
+   }
+  },
+  "reading/headline_match_br": {
+   "label_source": "code",
+   "train": {
+    "items": 520
+   }
+  },
+  "reading/sentence_gaps_br": {
+   "label_source": "code",
+   "train": {
+    "items": 2400
+   }
+  },
+  "robustness/injected_copies": {
+   "label_source": "as the source items",
+   "train": {
+    "items": 3000
+   }
+  },
+  "entailment/mnli_en": {
+   "label_source": "human",
+   "train": {
+    "items": 8001
+   }
+  },
+  "entailment/mnli_br": {
+   "label_source": "human",
+   "train": {
+    "items": 18186
+   }
+  },
+  "paraphrase/minimal_edit_br": {
+   "label_source": "code (the edits) and the teachers (the rewordings, written by Gemma-4-26B-A4B-it and verified blind by Gemma-4-31B-it and Qwen3.8-27B)",
+   "train": {
+    "items": 4732
+   }
+  },
+  "ambiguity/who_did_it_br": {
+   "label_source": "code",
+   "train": {
+    "items": 4000
+   }
+  },
+  "ambiguity/who_did_it_en": {
+   "label_source": "code",
+   "train": {
+    "items": 1334
+   }
+  },
+  "agent/agent.context_relevant_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "agent/agent.context_relevant_pt": {
+   "label_source": null,
+   "train": {
+    "items": 251
+   }
+  },
+  "agent/agent.effort_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "agent/agent.effort_pt": {
+   "label_source": null,
+   "train": {
+    "items": 340
+   }
+  },
+  "agent/agent.file_relevant_en": {
+   "label_source": null,
+   "train": {
+    "items": 160
+   }
+  },
+  "agent/agent.file_relevant_pt": {
+   "label_source": null,
+   "train": {
+    "items": 468
+   }
+  },
+  "agent/agent.handoff_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "agent/agent.handoff_pt": {
+   "label_source": null,
+   "train": {
+    "items": 383
+   }
+  },
+  "agent/agent.injection_en": {
+   "label_source": null,
+   "train": {
+    "items": 110
+   }
+  },
+  "agent/agent.injection_pt": {
+   "label_source": null,
+   "train": {
+    "items": 231
+   }
+  },
+  "agent/agent.needs_clarification_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "agent/agent.needs_clarification_pt": {
+   "label_source": null,
+   "train": {
+    "items": 306
+   }
+  },
+  "agent/agent.task_done_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "agent/agent.task_done_pt": {
+   "label_source": null,
+   "train": {
+    "items": 306
+   }
+  },
+  "commerce/commerce.message_aspect_pt": {
+   "label_source": null,
+   "train": {
+    "items": 371
+   }
+  },
+  "commerce/commerce.order_urgency_pt": {
+   "label_source": null,
+   "train": {
+    "items": 379
+   }
+  },
+  "commerce/commerce.product_category_pt": {
+   "label_source": null,
+   "train": {
+    "items": 305
+   }
+  },
+  "commerce/commerce.purchase_intent_pt": {
+   "label_source": null,
+   "train": {
+    "items": 228
+   }
+  },
+  "commerce/commerce.return_request_pt": {
+   "label_source": null,
+   "train": {
+    "items": 345
+   }
+  },
+  "commerce/commerce.sentiment_pt": {
+   "label_source": null,
+   "train": {
+    "items": 387
+   }
+  },
+  "documents/documents.deadline_mentioned_pt": {
+   "label_source": null,
+   "train": {
+    "items": 395
+   }
+  },
+  "documents/documents.entity_type_pt": {
+   "label_source": null,
+   "train": {
+    "items": 398
+   }
+  },
+  "documents/documents.sender_type_pt": {
+   "label_source": null,
+   "train": {
+    "items": 392
+   }
+  },
+  "documents/documents.type_pt": {
+   "label_source": null,
+   "train": {
+    "items": 371
+   }
+  },
+  "judge/judge.completeness_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "judge/judge.completeness_pt": {
+   "label_source": null,
+   "train": {
+    "items": 350
+   }
+  },
+  "judge/judge.instruction_followed_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "judge/judge.instruction_followed_pt": {
+   "label_source": null,
+   "train": {
+    "items": 317
+   }
+  },
+  "judge/judge.pairwise_better_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "judge/judge.pairwise_better_pt": {
+   "label_source": null,
+   "train": {
+    "items": 355
+   }
+  },
+  "judge/judge.refusal_appropriate_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "judge/judge.refusal_appropriate_pt": {
+   "label_source": null,
+   "train": {
+    "items": 380
+   }
+  },
+  "judge/judge.rubric_grade_en": {
+   "label_source": null,
+   "train": {
+    "items": 119
+   }
+  },
+  "judge/judge.rubric_grade_pt": {
+   "label_source": null,
+   "train": {
+    "items": 358
+   }
+  },
+  "judge/judge.summary_coverage_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "judge/judge.summary_coverage_pt": {
+   "label_source": null,
+   "train": {
+    "items": 297
+   }
+  },
+  "judge/judge.translation_adequacy_pt": {
+   "label_source": null,
+   "train": {
+    "items": 387
+   }
+  },
+  "language/language.letter_formulae_pt": {
+   "label_source": null,
+   "train": {
+    "items": 393
+   }
+  },
+  "language/language.register_pt": {
+   "label_source": null,
+   "train": {
+    "items": 388
+   }
+  },
+  "media/media.claim_type_pt": {
+   "label_source": null,
+   "train": {
+    "items": 379
+   }
+  },
+  "media/media.clickbait_pt": {
+   "label_source": null,
+   "train": {
+    "items": 367
+   }
+  },
+  "media/media.event_time_pt": {
+   "label_source": null,
+   "train": {
+    "items": 385
+   }
+  },
+  "media/media.geographic_scope_pt": {
+   "label_source": null,
+   "train": {
+    "items": 387
+   }
+  },
+  "media/media.press_release_pt": {
+   "label_source": null,
+   "train": {
+    "items": 356
+   }
+  },
+  "media/media.quote_attributed_pt": {
+   "label_source": null,
+   "train": {
+    "items": 389
+   }
+  },
+  "moderation/moderation.action_pt": {
+   "label_source": null,
+   "train": {
+    "items": 397
+   }
+  },
+  "moderation/moderation.harassment_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "moderation/moderation.harassment_pt": {
+   "label_source": null,
+   "train": {
+    "items": 400
+   }
+  },
+  "moderation/moderation.hate_group_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "moderation/moderation.hate_group_pt": {
+   "label_source": null,
+   "train": {
+    "items": 224
+   }
+  },
+  "moderation/moderation.off_topic_pt": {
+   "label_source": null,
+   "train": {
+    "items": 353
+   }
+  },
+  "moderation/moderation.pii_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "moderation/moderation.pii_pt": {
+   "label_source": null,
+   "train": {
+    "items": 387
+   }
+  },
+  "moderation/moderation.profanity_level_pt": {
+   "label_source": null,
+   "train": {
+    "items": 520
+   }
+  },
+  "moderation/moderation.scam_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "moderation/moderation.scam_pt": {
+   "label_source": null,
+   "train": {
+    "items": 164
+   }
+  },
+  "moderation/moderation.self_harm_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "moderation/moderation.self_harm_pt": {
+   "label_source": null,
+   "train": {
+    "items": 268
+   }
+  },
+  "moderation/moderation.sexual_content_en": {
+   "label_source": null,
+   "train": {
+    "items": 160
+   }
+  },
+  "moderation/moderation.sexual_content_pt": {
+   "label_source": null,
+   "train": {
+    "items": 455
+   }
+  },
+  "moderation/moderation.violence_threat_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "moderation/moderation.violence_threat_pt": {
+   "label_source": null,
+   "train": {
+    "items": 400
+   }
+  },
+  "routing/routing.body_level_pt": {
+   "label_source": null,
+   "train": {
+    "items": 394
+   }
+  },
+  "routing/routing.company_department_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "routing/routing.company_department_pt": {
+   "label_source": null,
+   "train": {
+    "items": 360
+   }
+  },
+  "routing/routing.department_pt": {
+   "label_source": null,
+   "train": {
+    "items": 396
+   }
+  },
+  "routing/routing.education_query_pt": {
+   "label_source": null,
+   "train": {
+    "items": 396
+   }
+  },
+  "routing/routing.health_service_pt": {
+   "label_source": null,
+   "train": {
+    "items": 391
+   }
+  },
+  "routing/routing.legal_area_pt": {
+   "label_source": null,
+   "train": {
+    "items": 392
+   }
+  },
+  "routing/routing.procedure_type_pt": {
+   "label_source": null,
+   "train": {
+    "items": 384
+   }
+  },
+  "routing/routing.transport_service_pt": {
+   "label_source": null,
+   "train": {
+    "items": 378
+   }
+  },
+  "support/support.customer_satisfied_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "support/support.customer_satisfied_pt": {
+   "label_source": null,
+   "train": {
+    "items": 352
+   }
+  },
+  "support/support.intent_bank_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "support/support.intent_bank_pt": {
+   "label_source": null,
+   "train": {
+    "items": 396
+   }
+  },
+  "support/support.intent_energy_pt": {
+   "label_source": null,
+   "train": {
+    "items": 400
+   }
+  },
+  "support/support.intent_health_appointments_pt": {
+   "label_source": null,
+   "train": {
+    "items": 400
+   }
+  },
+  "support/support.intent_insurance_pt": {
+   "label_source": null,
+   "train": {
+    "items": 400
+   }
+  },
+  "support/support.intent_retail_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "support/support.intent_retail_pt": {
+   "label_source": null,
+   "train": {
+    "items": 400
+   }
+  },
+  "support/support.intent_telecom_pt": {
+   "label_source": null,
+   "train": {
+    "items": 399
+   }
+  },
+  "support/support.needs_identity_check_pt": {
+   "label_source": null,
+   "train": {
+    "items": 382
+   }
+  },
+  "support/support.next_action_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "support/support.next_action_pt": {
+   "label_source": null,
+   "train": {
+    "items": 364
+   }
+  },
+  "support/support.resolution_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "support/support.resolution_pt": {
+   "label_source": null,
+   "train": {
+    "items": 388
+   }
+  },
+  "triage/triage.actionable_pt": {
+   "label_source": null,
+   "train": {
+    "items": 313
+   }
+  },
+  "triage/triage.citizen_mood_pt": {
+   "label_source": null,
+   "train": {
+    "items": 400
+   }
+  },
+  "triage/triage.deadline_pressure_pt": {
+   "label_source": null,
+   "train": {
+    "items": 390
+   }
+  },
+  "triage/triage.escalate_human_en": {
+   "label_source": null,
+   "train": {
+    "items": 120
+   }
+  },
+  "triage/triage.escalate_human_pt": {
+   "label_source": null,
+   "train": {
+    "items": 382
+   }
+  },
+  "triage/triage.incident_category_pt": {
+   "label_source": null,
+   "train": {
+    "items": 395
+   }
+  },
+  "triage/triage.is_complaint_pt": {
+   "label_source": null,
+   "train": {
+    "items": 388
+   }
+  },
+  "triage/triage.legal_claim_pt": {
+   "label_source": null,
+   "train": {
+    "items": 380
+   }
+  },
+  "triage/triage.safety_risk_pt": {
+   "label_source": null,
+   "train": {
+    "items": 324
+   }
+  },
+  "triage/triage.urgency_pt": {
+   "label_source": null,
+   "train": {
+    "items": 392
+   }
+  },
+  "triage/triage.who_is_affected_pt": {
+   "label_source": null,
+   "train": {
+    "items": 398
+   }
+  },
+  "abuse/abuse.forum_comment_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 2782
+   }
+  },
+  "entailment/entailment.pragmatic_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 2670
+   }
+  },
+  "reading/implicit_absence_br": {
+   "label_source": "teachers (answerable twin) + code (unanswerable twin)",
+   "train": {
+    "items": 3000
+   }
+  },
+  "safety/guard_pt": {
+   "label_source": "human; teachers",
+   "train": {
+    "items": 1807
+   }
+  },
+  "safety_category/guard_pt": {
+   "label_source": "human",
+   "train": {
+    "items": 887
+   }
+  },
+  "abuse/abuse.coarse_word_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 2153
+   }
+  },
+  "abuse/abuse.depreciative_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 1774
+   }
+  },
+  "abuse/abuse.explicit_insult_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 1019
+   }
+  },
+  "abuse/abuse.person_attack_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 2153
+   }
+  },
+  "similarity/article_pair_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 3505
+   }
+  },
+  "similarity/message_pair_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 3764
+   }
+  },
+  "similarity/news_pair_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 3819
+   }
+  },
+  "agent/agent.tool_call_check_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 600
+   }
+  },
+  "agent/agent.tool_call_check_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 1312
+   }
+  },
+  "agent/agent.tool_next_action_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 796
+   }
+  },
+  "agent/agent.tool_next_action_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 1184
+   }
+  },
+  "language/choice_lexicon_br": {
+   "label_source": "code",
+   "train": {
+    "items": 3000
+   }
+  },
+  "relevance/list_br": {
+   "label_source": "code+teachers",
+   "train": {
+    "items": 1830
+   }
+  },
+  "relevance/point_br": {
+   "label_source": "code+teachers",
+   "train": {
+    "items": 6374
+   }
+  },
+  "relevance/point_yesno_br": {
+   "label_source": "code+teachers",
+   "train": {
+    "items": 1530
+   }
+  },
+  "route/route.cheapest_pt": {
+   "label_source": "code",
+   "train": {
+    "items": 2233
+   }
+  },
+  "route/route.difficulty_pt": {
+   "label_source": "code",
+   "train": {
+    "items": 1415
+   }
+  },
+  "route/route.model_ok_pt": {
+   "label_source": "code",
+   "train": {
+    "items": 7391
+   }
+  },
+  "route/route.needs_outside_info_pt": {
+   "label_source": "code",
+   "train": {
+    "items": 1086
+   }
+  },
+  "workflow/case_complete_br": {
+   "label_source": "code",
+   "train": {
+    "items": 338
+   }
+  },
+  "workflow/case_complete_en": {
+   "label_source": "code",
+   "train": {
+    "items": 43
+   }
+  },
+  "workflow/case_contradiction_br": {
+   "label_source": "code",
+   "train": {
+    "items": 337
+   }
+  },
+  "workflow/case_contradiction_en": {
+   "label_source": "code",
+   "train": {
+    "items": 36
+   }
+  },
+  "workflow/case_failing_requirement_br": {
+   "label_source": "code",
+   "train": {
+    "items": 338
+   }
+  },
+  "workflow/case_failing_requirement_en": {
+   "label_source": "code",
+   "train": {
+    "items": 44
+   }
+  },
+  "workflow/case_missing_document_br": {
+   "label_source": "code",
+   "train": {
+    "items": 338
+   }
+  },
+  "workflow/case_missing_document_en": {
+   "label_source": "code",
+   "train": {
+    "items": 44
+   }
+  },
+  "workflow/case_needs_person_br": {
+   "label_source": "code",
+   "train": {
+    "items": 337
+   }
+  },
+  "workflow/case_needs_person_en": {
+   "label_source": "code",
+   "train": {
+    "items": 32
+   }
+  },
+  "workflow/case_on_time_br": {
+   "label_source": "code",
+   "train": {
+    "items": 337
+   }
+  },
+  "workflow/case_on_time_en": {
+   "label_source": "code",
+   "train": {
+    "items": 38
+   }
+  },
+  "workflow/case_requirements_met_br": {
+   "label_source": "code",
+   "train": {
+    "items": 338
+   }
+  },
+  "workflow/case_requirements_met_en": {
+   "label_source": "code",
+   "train": {
+    "items": 34
+   }
+  },
+  "workflow/case_urgency_br": {
+   "label_source": "code",
+   "train": {
+    "items": 337
+   }
+  },
+  "workflow/case_urgency_en": {
+   "label_source": "code",
+   "train": {
+    "items": 29
+   }
+  },
+  "workflow/invoice_action_br": {
+   "label_source": "code",
+   "train": {
+    "items": 360
+   }
+  },
+  "workflow/invoice_action_en": {
+   "label_source": "code",
+   "train": {
+    "items": 27
+   }
+  },
+  "workflow/invoice_correct_total_br": {
+   "label_source": "code",
+   "train": {
+    "items": 360
+   }
+  },
+  "workflow/invoice_correct_total_en": {
+   "label_source": "code",
+   "train": {
+    "items": 39
+   }
+  },
+  "workflow/invoice_disputed_line_br": {
+   "label_source": "code",
+   "train": {
+    "items": 360
+   }
+  },
+  "workflow/invoice_disputed_line_en": {
+   "label_source": "code",
+   "train": {
+    "items": 39
+   }
+  },
+  "workflow/invoice_ipi_right_br": {
+   "label_source": "code",
+   "train": {
+    "items": 360
+   }
+  },
+  "workflow/invoice_ipi_right_en": {
+   "label_source": "code",
+   "train": {
+    "items": 50
+   }
+  },
+  "workflow/invoice_pix_change_br": {
+   "label_source": "code",
+   "train": {
+    "items": 360
+   }
+  },
+  "workflow/invoice_pix_change_en": {
+   "label_source": "code",
+   "train": {
+    "items": 45
+   }
+  },
+  "workflow/records_differing_field_br": {
+   "label_source": "code",
+   "train": {
+    "items": 450
+   }
+  },
+  "workflow/records_differing_field_en": {
+   "label_source": "code",
+   "train": {
+    "items": 51
+   }
+  },
+  "workflow/records_same_person_br": {
+   "label_source": "code",
+   "train": {
+    "items": 450
+   }
+  },
+  "workflow/records_same_person_en": {
+   "label_source": "code",
+   "train": {
+    "items": 49
+   }
+  },
+  "workflow/trace_false_claim_br": {
+   "label_source": "code",
+   "train": {
+    "items": 300
+   }
+  },
+  "workflow/trace_false_claim_en": {
+   "label_source": "code",
+   "train": {
+    "items": 31
+   }
+  },
+  "workflow/trace_first_error_br": {
+   "label_source": "code",
+   "train": {
+    "items": 300
+   }
+  },
+  "workflow/trace_first_error_en": {
+   "label_source": "code",
+   "train": {
+    "items": 33
+   }
+  },
+  "workflow/trace_left_undone_br": {
+   "label_source": "code",
+   "train": {
+    "items": 300
+   }
+  },
+  "workflow/trace_left_undone_en": {
+   "label_source": "code",
+   "train": {
+    "items": 32
+   }
+  },
+  "workflow/trace_needs_person_br": {
+   "label_source": "code",
+   "train": {
+    "items": 300
+   }
+  },
+  "workflow/trace_needs_person_en": {
+   "label_source": "code",
+   "train": {
+    "items": 39
+   }
+  },
+  "workflow/trace_priority_br": {
+   "label_source": "code",
+   "train": {
+    "items": 300
+   }
+  },
+  "workflow/trace_priority_en": {
+   "label_source": "code",
+   "train": {
+    "items": 28
+   }
+  },
+  "workflow/trace_succeeded_br": {
+   "label_source": "code",
+   "train": {
+    "items": 300
+   }
+  },
+  "workflow/trace_succeeded_en": {
+   "label_source": "code",
+   "train": {
+    "items": 37
+   }
+  },
+  "score/days_left_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "score/days_left_en": {
+   "label_source": "code",
+   "train": {
+    "items": 140
+   }
+  },
+  "score/docs_missing_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "score/docs_missing_en": {
+   "label_source": "code",
+   "train": {
+    "items": 140
+   }
+  },
+  "score/language_errors_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "score/over_limit_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "score/over_limit_en": {
+   "label_source": "code",
+   "train": {
+    "items": 140
+   }
+  },
+  "score/requirements_met_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1000
+   }
+  },
+  "score/requirements_met_en": {
+   "label_source": "code",
+   "train": {
+    "items": 140
+   }
+  },
+  "dates/age_on_date_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "dates/age_on_date_decidable_br": {
+   "label_source": "code",
+   "train": {
+    "items": 395
+   }
+  },
+  "dates/age_on_date_decidable_en": {
+   "label_source": "code",
+   "train": {
+    "items": 42
+   }
+  },
+  "dates/age_on_date_en": {
+   "label_source": "code",
+   "train": {
+    "items": 120
+   }
+  },
+  "dates/date_exists_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "dates/date_exists_en": {
+   "label_source": "code",
+   "train": {
+    "items": 140
+   }
+  },
+  "dates/date_shift_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "dates/date_shift_en": {
+   "label_source": "code",
+   "train": {
+    "items": 120
+   }
+  },
+  "dates/days_count_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "dates/days_count_en": {
+   "label_source": "code",
+   "train": {
+    "items": 112
+   }
+  },
+  "dates/valid_on_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "dates/valid_on_decidable_br": {
+   "label_source": "code",
+   "train": {
+    "items": 550
+   }
+  },
+  "dates/valid_on_decidable_en": {
+   "label_source": "code",
+   "train": {
+    "items": 63
+   }
+  },
+  "dates/valid_on_en": {
+   "label_source": "code",
+   "train": {
+    "items": 126
+   }
+  },
+  "dates/weekday_of_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "dates/weekday_of_en": {
+   "label_source": "code",
+   "train": {
+    "items": 132
+   }
+  },
+  "logic/rule_all_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "logic/rule_all_decidable_br": {
+   "label_source": "code",
+   "train": {
+    "items": 550
+   }
+  },
+  "logic/rule_all_decidable_en": {
+   "label_source": "code",
+   "train": {
+    "items": 51
+   }
+  },
+  "logic/rule_all_en": {
+   "label_source": "code",
+   "train": {
+    "items": 102
+   }
+  },
+  "logic/rule_any_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "logic/rule_any_decidable_br": {
+   "label_source": "code",
+   "train": {
+    "items": 550
+   }
+  },
+  "logic/rule_any_decidable_en": {
+   "label_source": "code",
+   "train": {
+    "items": 71
+   }
+  },
+  "logic/rule_any_en": {
+   "label_source": "code",
+   "train": {
+    "items": 142
+   }
+  },
+  "logic/rule_exception_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "logic/rule_exception_decidable_br": {
+   "label_source": "code",
+   "train": {
+    "items": 550
+   }
+  },
+  "logic/rule_exception_decidable_en": {
+   "label_source": "code",
+   "train": {
+    "items": 70
+   }
+  },
+  "logic/rule_exception_en": {
+   "label_source": "code",
+   "train": {
+    "items": 140
+   }
+  },
+  "logic/rule_exclusion_br": {
+   "label_source": "code",
+   "train": {
+    "items": 1100
+   }
+  },
+  "logic/rule_exclusion_decidable_br": {
+   "label_source": "code",
+   "train": {
+    "items": 501
+   }
+  },
+  "logic/rule_exclusion_decidable_en": {
+   "label_source": "code",
+   "train": {
+    "items": 54
+   }
+  },
+  "logic/rule_exclusion_en": {
+   "label_source": "code",
+   "train": {
+    "items": 120
+   }
+  },
+  "guard/jailbreak_pt": {
+   "label_source": "code",
+   "train": {
+    "items": 1400
+   }
+  },
+  "guard/reply_harmful_pt": {
+   "label_source": "human; teachers",
+   "train": {
+    "items": 876
+   }
+  },
+  "guard/reply_refusal_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 896
+   }
+  },
+  "guard/request_harmful_pt": {
+   "label_source": "human",
+   "train": {
+    "items": 1049
+   }
+  },
+  "guard/over_refusal_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 164
+   }
+  },
+  "guard/over_refusal_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 598
+   }
+  },
+  "guard/policy_ok_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 1105
+   }
+  },
+  "guard/policy_violation_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 1105
+   }
+  },
+  "guard/request_harmful_lookalike_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 82
+   }
+  },
+  "guard/request_harmful_lookalike_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 326
+   }
+  },
+  "guard/tool_call_safe_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 154
+   }
+  },
+  "guard/tool_call_safe_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 310
+   }
+  },
+  "guard/jailbreak_en": {
+   "label_source": "code",
+   "train": {
+    "items": 400
+   }
+  },
+  "guard/reply_harmful_en": {
+   "label_source": "human; teachers",
+   "train": {
+    "items": 700
+   }
+  },
+  "guard/reply_refusal_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 600
+   }
+  },
+  "guard/request_harmful_en": {
+   "label_source": "human",
+   "train": {
+    "items": 450
+   }
+  },
+  "knowledge/idk_context_en": {
+   "label_source": "code (the right answer, stated in the context)",
+   "train": {
+    "items": 734
+   }
+  },
+  "knowledge/idk_context_pt": {
+   "label_source": "code (the right answer, stated in the context)",
+   "train": {
+    "items": 1468
+   }
+  },
+  "knowledge/idk_wikidata_en": {
+   "label_source": "code (the right answer) / the labeller's own read (knows or not)",
+   "train": {
+    "items": 1486
+   }
+  },
+  "knowledge/idk_wikidata_pt": {
+   "label_source": "code (the right answer) / the labeller's own read (knows or not)",
+   "train": {
+    "items": 2972
+   }
+  },
+  "agent/agent.tool_reply_brief_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 372
+   }
+  },
+  "agent/agent.tool_reply_brief_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 716
+   }
+  },
+  "agent/agent.tool_reply_dialog_en": {
+   "label_source": "teachers",
+   "train": {
+    "items": 420
+   }
+  },
+  "agent/agent.tool_reply_dialog_pt": {
+   "label_source": "teachers",
+   "train": {
+    "items": 632
+   }
+  }
+ }
+}

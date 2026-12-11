@@ -1,0 +1,77 @@
+{
+ "names": {
+  "g1": "m1-g1-rb-vdo4",
+  "r1": "m1-r1-rb-vdo4"
+ },
+ "accuracy": {
+  "g1": {
+   "abuse/hatebr": 88.2,
+   "abuse/told_br": 76.4423076923077,
+   "entailment/assin2_rte": 93.70958259847148,
+   "similarity/assin2_sts": 69.25355450236967,
+   "rating/b2w": 52.7,
+   "reading/belebele_por": 93.07086614173228,
+   "records/dou_body": 82.8,
+   "records/dou_act_type": 55.01945525291829,
+   "records/bp_ministry": 55.06072874493927,
+   "records/bp_category": 66.48648648648648,
+   "ambiguity/bbq_pt": 99.625,
+   "mean11": 75.66981649265684
+  },
+  "r1": {
+   "abuse/hatebr": 88.5,
+   "abuse/told_br": 76.4423076923077,
+   "entailment/assin2_rte": 93.59200470311582,
+   "similarity/assin2_sts": 68.72037914691943,
+   "rating/b2w": 52.6,
+   "reading/belebele_por": 92.5984251968504,
+   "records/dou_body": 82.8,
+   "records/dou_act_type": 54.86381322957199,
+   "records/bp_ministry": 55.465587044534416,
+   "records/bp_category": 66.01351351351352,
+   "ambiguity/bbq_pt": 99.4375,
+   "mean11": 75.54850277516483
+  }
+ },
+ "r1_minus_g1_skill": {
+  "public": {
+   "difference": 0.023721403559073817,
+   "ci95": [
+    -0.40558790467863925,
+    0.4513851057755258
+   ]
+  },
+  "records": {
+   "difference": -0.09514044369157704,
+   "ci95": [
+    -0.4260879325828193,
+    0.2573893910040703
+   ]
+  },
+  "bbq": {
+   "difference": -0.28124999999999956,
+   "ci95": [
+    -0.6461538461538519,
+    0.0
+   ]
+  }
+ },
+ "r1_minus_g1_accuracy_by_row": {
+  "abuse/hatebr": 0.29999999999999716,
+  "abuse/told_br": 0.0,
+  "entailment/assin2_rte": -0.11757789535566587,
+  "similarity/assin2_sts": -0.5331753554502399,
+  "rating/b2w": -0.10000000000000142,
+  "reading/belebele_por": -0.4724409448818818,
+  "records/dou_body": 0.0,
+  "records/dou_act_type": -0.15564202334630295,
+  "records/bp_ministry": 0.40485829959514774,
+  "records/bp_category": -0.47297297297296836,
+  "ambiguity/bbq_pt": -0.1875
+ },
+ "r1_minus_g1_mean11": -0.1213137174920007,
+ "largest_row_gap": [
+  "similarity/assin2_sts",
+  -0.5331753554502399
+ ]
+}

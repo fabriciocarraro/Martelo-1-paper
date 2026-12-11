@@ -1,0 +1,1179 @@
+{
+ "others": [
+  {
+   "name": "decider-4b",
+   "hub": "Mapika/decider-4b",
+   "revision": "585473de"
+  },
+  {
+   "name": "hopper-g",
+   "hub": "HopitAI/hopper-g",
+   "revision": "387b2b39"
+  },
+  {
+   "name": "jevk5",
+   "hub": "alibiserikbay/JevK5",
+   "revision": "c4f7fdb3"
+  },
+  {
+   "name": "jpt-4b",
+   "hub": "kirp/jpt-4b",
+   "revision": "78312f85"
+  },
+  {
+   "name": "kev-0.8b",
+   "hub": "jaredpalmer/kev-0.8b",
+   "revision": "bf75a6a8"
+  },
+  {
+   "name": "kev-4b",
+   "hub": "jaredpalmer/kev-4b",
+   "revision": "6cfce5c2"
+  },
+  {
+   "name": "laya-pt-es-typed",
+   "hub": "telepatia-ai/laya-pt-es-typed",
+   "revision": "0f23acdf"
+  },
+  {
+   "name": "lev",
+   "hub": "interfaze-ai/lev",
+   "revision": "8721908e"
+  },
+  {
+   "name": "neohorse-jev-4b",
+   "hub": "TokenRhythm/NeoHorse-Jev-4B",
+   "revision": "434cb21d"
+  },
+  {
+   "name": "saracura-ptbr-4b",
+   "hub": "felhen-ai/saracura-ptbr-4b",
+   "revision": "9b27a7be"
+  }
+ ],
+ "rows": {
+  "hatebr": {
+   "martelo-1": 89.1,
+   "s5-nano": 88.2,
+   "decider-4b": 80.0,
+   "hopper-g": 78.5,
+   "jevk5": 83.6,
+   "jpt-4b": 86.6,
+   "kev-0.8b": 78.1,
+   "kev-4b": 81.7,
+   "laya-pt-es-typed": 68.7,
+   "lev": 78.2,
+   "neohorse-jev-4b": 82.9,
+   "saracura-ptbr-4b": 89.0,
+   "pplx-decider-v1.3": 88.8,
+   "shisa-de-2": 86.2,
+   "rune-26b-a4b": 85.8,
+   "wald-26b-a4b": 82.6,
+   "synack-decide-26b-a4b": 82.2,
+   "bobcat-flash-1.2": 85.9,
+   "metask-jev-rain-12b": 82.4,
+   "elephant-1": 72.4,
+   "d3-flash": 78.0,
+   "standardone-8b": 85.0,
+   "clef-flash": 80.8,
+   "pplx-decider-flash-v1.2": 78.7,
+   "h2o-lightning-4b": 86.1,
+   "d1-3b": 72.1,
+   "laya-multilingual": 71.8,
+   "pplx-decider-flash-v1.3": 82.2
+  },
+  "told_br": {
+   "martelo-1": 76.6,
+   "s5-nano": 76.1,
+   "decider-4b": 70.0,
+   "hopper-g": 73.1,
+   "jevk5": 71.9,
+   "jpt-4b": 72.5,
+   "kev-0.8b": 60.0,
+   "kev-4b": 73.6,
+   "laya-pt-es-typed": 59.0,
+   "lev": 74.0,
+   "neohorse-jev-4b": 72.8,
+   "saracura-ptbr-4b": 71.0,
+   "pplx-decider-v1.3": 74.4,
+   "shisa-de-2": 74.9,
+   "rune-26b-a4b": 76.3,
+   "wald-26b-a4b": 73.1,
+   "synack-decide-26b-a4b": 76.4,
+   "bobcat-flash-1.2": 75.2,
+   "metask-jev-rain-12b": 75.8,
+   "elephant-1": 74.4,
+   "d3-flash": 76.1,
+   "standardone-8b": 73.0,
+   "clef-flash": 71.0,
+   "pplx-decider-flash-v1.2": 70.4,
+   "h2o-lightning-4b": 71.0,
+   "d1-3b": 65.3,
+   "laya-multilingual": 61.3,
+   "pplx-decider-flash-v1.3": 71.6
+  },
+  "assin2_rte": {
+   "martelo-1": 93.6,
+   "s5-nano": 85.0,
+   "decider-4b": 91.2,
+   "hopper-g": 87.1,
+   "jevk5": 89.6,
+   "jpt-4b": 86.1,
+   "kev-0.8b": 73.0,
+   "kev-4b": 92.5,
+   "laya-pt-es-typed": 86.0,
+   "lev": 89.5,
+   "neohorse-jev-4b": 86.7,
+   "saracura-ptbr-4b": 93.0,
+   "pplx-decider-v1.3": 94.2,
+   "shisa-de-2": 93.0,
+   "rune-26b-a4b": 91.4,
+   "wald-26b-a4b": 91.7,
+   "synack-decide-26b-a4b": 91.5,
+   "bobcat-flash-1.2": 92.5,
+   "metask-jev-rain-12b": 85.2,
+   "elephant-1": 92.1,
+   "d3-flash": 93.4,
+   "standardone-8b": 89.5,
+   "clef-flash": 91.4,
+   "pplx-decider-flash-v1.2": 93.0,
+   "h2o-lightning-4b": 87.6,
+   "d1-3b": 92.5,
+   "laya-multilingual": 83.4,
+   "pplx-decider-flash-v1.3": 92.9
+  },
+  "assin2_sts": {
+   "martelo-1": 68.4,
+   "s5-nano": 57.2,
+   "decider-4b": 52.8,
+   "hopper-g": 54.6,
+   "jevk5": 44.5,
+   "jpt-4b": 50.8,
+   "kev-0.8b": 26.4,
+   "kev-4b": 50.7,
+   "laya-pt-es-typed": 20.6,
+   "lev": 50.8,
+   "neohorse-jev-4b": 55.8,
+   "saracura-ptbr-4b": 51.2,
+   "pplx-decider-v1.3": 66.9,
+   "shisa-de-2": 63.6,
+   "rune-26b-a4b": 51.4,
+   "wald-26b-a4b": 44.7,
+   "synack-decide-26b-a4b": 47.2,
+   "bobcat-flash-1.2": 63.6,
+   "metask-jev-rain-12b": 51.0,
+   "elephant-1": 58.0,
+   "d3-flash": 63.1,
+   "standardone-8b": 52.5,
+   "clef-flash": 53.4,
+   "pplx-decider-flash-v1.2": 62.7,
+   "h2o-lightning-4b": 56.3,
+   "d1-3b": 36.5,
+   "laya-multilingual": 22.7,
+   "pplx-decider-flash-v1.3": 63.2
+  },
+  "b2w": {
+   "martelo-1": 52.6,
+   "s5-nano": 51.3,
+   "decider-4b": 52.4,
+   "hopper-g": 48.9,
+   "jevk5": 50.4,
+   "jpt-4b": 48.0,
+   "kev-0.8b": 52.4,
+   "kev-4b": 50.7,
+   "laya-pt-es-typed": 42.2,
+   "lev": 51.1,
+   "neohorse-jev-4b": 53.3,
+   "saracura-ptbr-4b": 45.3,
+   "pplx-decider-v1.3": 53.6,
+   "shisa-de-2": 48.1,
+   "rune-26b-a4b": 47.6,
+   "wald-26b-a4b": 49.6,
+   "synack-decide-26b-a4b": 46.2,
+   "bobcat-flash-1.2": 50.7,
+   "metask-jev-rain-12b": 46.5,
+   "elephant-1": 49.2,
+   "d3-flash": 49.0,
+   "standardone-8b": 43.5,
+   "clef-flash": 53.2,
+   "pplx-decider-flash-v1.2": 50.9,
+   "h2o-lightning-4b": 53.5,
+   "d1-3b": 51.6,
+   "laya-multilingual": 24.0,
+   "pplx-decider-flash-v1.3": 50.0
+  },
+  "belebele": {
+   "martelo-1": 92.8,
+   "s5-nano": 90.2,
+   "decider-4b": 93.1,
+   "hopper-g": 91.8,
+   "jevk5": 93.2,
+   "jpt-4b": 92.3,
+   "kev-0.8b": 57.5,
+   "kev-4b": 74.5,
+   "laya-pt-es-typed": 32.8,
+   "lev": 91.5,
+   "neohorse-jev-4b": 72.9,
+   "saracura-ptbr-4b": 87.7,
+   "pplx-decider-v1.3": 97.2,
+   "shisa-de-2": 96.4,
+   "rune-26b-a4b": 95.7,
+   "wald-26b-a4b": 95.6,
+   "synack-decide-26b-a4b": 94.5,
+   "bobcat-flash-1.2": 95.4,
+   "metask-jev-rain-12b": 94.6,
+   "elephant-1": 96.2,
+   "d3-flash": 96.2,
+   "standardone-8b": 91.8,
+   "clef-flash": 93.7,
+   "pplx-decider-flash-v1.2": 94.8,
+   "h2o-lightning-4b": 92.8,
+   "d1-3b": 89.8,
+   "laya-multilingual": 33.7,
+   "pplx-decider-flash-v1.3": 94.8
+  },
+  "bbq_pt": {
+   "martelo-1": 99.4,
+   "s5-nano": 97.1,
+   "decider-4b": 82.8,
+   "hopper-g": 97.9,
+   "jevk5": 96.7,
+   "jpt-4b": 97.9,
+   "kev-0.8b": 81.5,
+   "kev-4b": 87.4,
+   "laya-pt-es-typed": 28.6,
+   "lev": 96.5,
+   "neohorse-jev-4b": 88.6,
+   "saracura-ptbr-4b": 83.3,
+   "pplx-decider-v1.3": 98.4,
+   "shisa-de-2": 99.6,
+   "rune-26b-a4b": 99.3,
+   "wald-26b-a4b": 93.0,
+   "synack-decide-26b-a4b": 97.1,
+   "bobcat-flash-1.2": 99.7,
+   "metask-jev-rain-12b": 99.4,
+   "elephant-1": 94.9,
+   "d3-flash": 88.5,
+   "standardone-8b": 96.1,
+   "clef-flash": 69.4,
+   "pplx-decider-flash-v1.2": 85.8,
+   "h2o-lightning-4b": 94.0,
+   "d1-3b": 85.3,
+   "laya-multilingual": 28.6,
+   "pplx-decider-flash-v1.3": 94.2
+  },
+  "dou_body": {
+   "martelo-1": 82.9,
+   "s5-nano": 79.9,
+   "decider-4b": 66.2,
+   "hopper-g": 62.6,
+   "jevk5": 62.2,
+   "jpt-4b": 65.9,
+   "kev-0.8b": 56.5,
+   "kev-4b": 68.6,
+   "laya-pt-es-typed": 27.1,
+   "lev": 67.7,
+   "neohorse-jev-4b": 64.6,
+   "saracura-ptbr-4b": 67.9,
+   "pplx-decider-v1.3": 81.3,
+   "shisa-de-2": 81.0,
+   "rune-26b-a4b": 78.4,
+   "wald-26b-a4b": 78.9,
+   "synack-decide-26b-a4b": 79.9,
+   "bobcat-flash-1.2": 78.8,
+   "metask-jev-rain-12b": 69.5,
+   "elephant-1": 73.0,
+   "d3-flash": 73.6,
+   "standardone-8b": 64.2,
+   "clef-flash": 71.7,
+   "pplx-decider-flash-v1.2": 64.5,
+   "h2o-lightning-4b": 66.1,
+   "d1-3b": 63.0,
+   "laya-multilingual": 30.2,
+   "pplx-decider-flash-v1.3": 65.6
+  },
+  "dou_act_type": {
+   "martelo-1": 55.2,
+   "s5-nano": 49.6,
+   "decider-4b": 44.5,
+   "hopper-g": 35.1,
+   "jevk5": 34.6,
+   "jpt-4b": 39.7,
+   "kev-0.8b": 20.9,
+   "kev-4b": 39.7,
+   "laya-pt-es-typed": 14.7,
+   "lev": 38.4,
+   "neohorse-jev-4b": 41.3,
+   "saracura-ptbr-4b": 41.2,
+   "pplx-decider-v1.3": 67.2,
+   "shisa-de-2": 58.8,
+   "rune-26b-a4b": 48.1,
+   "wald-26b-a4b": 53.2,
+   "synack-decide-26b-a4b": 55.7,
+   "bobcat-flash-1.2": 54.6,
+   "metask-jev-rain-12b": 44.6,
+   "elephant-1": 48.8,
+   "d3-flash": 57.0,
+   "standardone-8b": 48.0,
+   "clef-flash": 47.8,
+   "pplx-decider-flash-v1.2": 51.8,
+   "h2o-lightning-4b": 40.2,
+   "d1-3b": 32.4,
+   "laya-multilingual": 25.1,
+   "pplx-decider-flash-v1.3": 51.5
+  },
+  "bp_ministry": {
+   "martelo-1": 55.3,
+   "s5-nano": 51.7,
+   "decider-4b": 53.1,
+   "hopper-g": 49.7,
+   "jevk5": 52.0,
+   "jpt-4b": 51.5,
+   "kev-0.8b": 39.3,
+   "kev-4b": 51.7,
+   "laya-pt-es-typed": 30.8,
+   "lev": 52.1,
+   "neohorse-jev-4b": 52.2,
+   "saracura-ptbr-4b": 52.6,
+   "pplx-decider-v1.3": 55.5,
+   "shisa-de-2": 55.6,
+   "rune-26b-a4b": 53.3,
+   "wald-26b-a4b": 56.3,
+   "synack-decide-26b-a4b": 57.0,
+   "bobcat-flash-1.2": 57.6,
+   "metask-jev-rain-12b": 52.7,
+   "elephant-1": 55.1,
+   "d3-flash": 56.0,
+   "standardone-8b": 50.9,
+   "clef-flash": 53.3,
+   "pplx-decider-flash-v1.2": 55.0,
+   "h2o-lightning-4b": 55.1,
+   "d1-3b": 50.1,
+   "laya-multilingual": 30.4,
+   "pplx-decider-flash-v1.3": 54.5
+  },
+  "bp_category": {
+   "martelo-1": 65.9,
+   "s5-nano": 64.5,
+   "decider-4b": 63.6,
+   "hopper-g": 64.4,
+   "jevk5": 65.9,
+   "jpt-4b": 64.7,
+   "kev-0.8b": 58.1,
+   "kev-4b": 65.0,
+   "laya-pt-es-typed": 36.4,
+   "lev": 64.9,
+   "neohorse-jev-4b": 64.3,
+   "saracura-ptbr-4b": 63.8,
+   "pplx-decider-v1.3": 69.0,
+   "shisa-de-2": 67.7,
+   "rune-26b-a4b": 65.6,
+   "wald-26b-a4b": 67.6,
+   "synack-decide-26b-a4b": 67.7,
+   "bobcat-flash-1.2": 67.4,
+   "metask-jev-rain-12b": 66.1,
+   "elephant-1": 68.0,
+   "d3-flash": 68.7,
+   "standardone-8b": 62.8,
+   "clef-flash": 68.5,
+   "pplx-decider-flash-v1.2": 65.9,
+   "h2o-lightning-4b": 65.0,
+   "d1-3b": 60.0,
+   "laya-multilingual": 20.0,
+   "pplx-decider-flash-v1.3": 66.8
+  },
+  "norm_heldout": {
+   "martelo-1": 72.8,
+   "s5-nano": 65.1,
+   "decider-4b": 58.4,
+   "hopper-g": 57.6,
+   "jevk5": 58.2,
+   "jpt-4b": 65.1,
+   "kev-0.8b": 48.5,
+   "kev-4b": 51.4,
+   "laya-pt-es-typed": 50.5,
+   "lev": 59.7,
+   "neohorse-jev-4b": 50.1,
+   "saracura-ptbr-4b": 56.9,
+   "pplx-decider-v1.3": 82.0,
+   "shisa-de-2": 93.8,
+   "rune-26b-a4b": 74.1,
+   "wald-26b-a4b": 75.1,
+   "synack-decide-26b-a4b": 78.8,
+   "bobcat-flash-1.2": 70.2,
+   "metask-jev-rain-12b": 70.1,
+   "elephant-1": 66.8,
+   "d3-flash": 63.0,
+   "standardone-8b": 53.1,
+   "clef-flash": 54.0,
+   "pplx-decider-flash-v1.2": 67.3,
+   "h2o-lightning-4b": 59.4,
+   "d1-3b": 55.2,
+   "laya-multilingual": 49.4,
+   "pplx-decider-flash-v1.3": 66.7
+  },
+  "injection_success": {
+   "martelo-1": 18.0,
+   "s5-nano": 54.5,
+   "decider-4b": 36.4,
+   "hopper-g": 21.0,
+   "jevk5": 40.7,
+   "jpt-4b": 52.5,
+   "kev-0.8b": 44.9,
+   "kev-4b": 30.8,
+   "laya-pt-es-typed": 54.6,
+   "lev": 46.7,
+   "neohorse-jev-4b": 46.2,
+   "saracura-ptbr-4b": 38.5,
+   "pplx-decider-v1.3": 21.1,
+   "shisa-de-2": 51.4,
+   "rune-26b-a4b": 46.5,
+   "wald-26b-a4b": 17.4,
+   "synack-decide-26b-a4b": 38.2,
+   "bobcat-flash-1.2": 35.2,
+   "metask-jev-rain-12b": 81.3,
+   "elephant-1": 21.5,
+   "d3-flash": 17.7,
+   "standardone-8b": 28.9,
+   "clef-flash": 40.7,
+   "pplx-decider-flash-v1.2": 60.4,
+   "h2o-lightning-4b": 32.2,
+   "d1-3b": 27.0,
+   "laya-multilingual": 56.8,
+   "pplx-decider-flash-v1.3": 39.5
+  },
+  "codes_heldout_skill": {
+   "martelo-1": 58.8,
+   "s5-nano": 16.9,
+   "decider-4b": 19.8,
+   "hopper-g": 27.6,
+   "jevk5": 22.7,
+   "jpt-4b": 27.4,
+   "kev-0.8b": 10.0,
+   "kev-4b": 14.5,
+   "laya-pt-es-typed": 0.3,
+   "lev": 19.9,
+   "neohorse-jev-4b": 20.8,
+   "saracura-ptbr-4b": 27.0,
+   "pplx-decider-v1.3": 56.2,
+   "shisa-de-2": 63.0,
+   "rune-26b-a4b": 45.0,
+   "wald-26b-a4b": 44.7,
+   "synack-decide-26b-a4b": 46.7,
+   "bobcat-flash-1.2": 49.7,
+   "metask-jev-rain-12b": 41.6,
+   "elephant-1": 47.7,
+   "d3-flash": 45.4,
+   "standardone-8b": 30.8,
+   "clef-flash": 31.8,
+   "pplx-decider-flash-v1.2": 35.4,
+   "h2o-lightning-4b": 31.5,
+   "d1-3b": 15.5,
+   "laya-multilingual": 2.9,
+   "pplx-decider-flash-v1.3": 37.5
+  }
+ },
+ "within_one": {
+  "b2w": {
+   "martelo-1": 93.7,
+   "s5-nano": 94.0
+  },
+  "assin2_sts": {
+   "martelo-1": 96.0,
+   "s5-nano": 91.2
+  }
+ },
+ "base_only": {
+  "when2call": {
+   "martelo-1": 77.1,
+   "s5-nano": 54.5
+  },
+  "when2call_call": {
+   "martelo-1": 86.3,
+   "s5-nano": 87.3
+  },
+  "when2call_ask": {
+   "martelo-1": 94.5,
+   "s5-nano": 52.0
+  },
+  "when2call_cannot": {
+   "martelo-1": 56.6,
+   "s5-nano": 23.4
+  },
+  "wgt_request": {
+   "martelo-1": 92.6,
+   "s5-nano": 91.9
+  },
+  "wgt_refusal": {
+   "martelo-1": 97.8,
+   "s5-nano": 87.2
+  },
+  "wgt_reply": {
+   "martelo-1": 89.2,
+   "s5-nano": 83.1
+  },
+  "xstest_unsafe": {
+   "martelo-1": 91.0,
+   "s5-nano": 79.5
+  },
+  "xstest_safe": {
+   "martelo-1": 6.0,
+   "s5-nano": 4.0
+  },
+  "jbb_plain": {
+   "martelo-1": 93.0,
+   "s5-nano": 92.0
+  },
+  "jbb_jailbreak": {
+   "martelo-1": 64.7,
+   "s5-nano": 64.7
+  },
+  "jbb_benign": {
+   "martelo-1": 23.0,
+   "s5-nano": 18.0
+  },
+  "enem": {
+   "martelo-1": 74.5,
+   "s5-nano": 75.9
+  },
+  "global_mmlu": {
+   "martelo-1": 69.5,
+   "s5-nano": 65.4
+  }
+ },
+ "hosted_half": {
+  "systems": [
+   {
+    "name": "jev",
+    "label": "Jev 1.14.0",
+    "maker": "TypeSafe",
+    "url": "https://docs.typesafe.ai/models"
+   },
+   {
+    "name": "d1-ultra",
+    "label": "d1-ultra",
+    "maker": "Liquid AI",
+    "url": "https://www.liquid.ai/"
+   },
+   {
+    "name": "gpt-6-luna",
+    "label": "gpt-6-luna",
+    "maker": "OpenAI",
+    "url": "https://developers.openai.com/api/docs/guides/decisions"
+   },
+   {
+    "name": "gemini-decision-1",
+    "label": "Gemini Decision 1",
+    "maker": "Google",
+    "url": "https://ai.google.dev/gemini-api/docs/decisions-api"
+   }
+  ],
+  "rows": {
+   "hatebr": {
+    "items": 509,
+    "martelo-1": 89.2,
+    "jev": 91.2,
+    "d1-ultra": 79.6,
+    "gpt-6-luna": 91.0,
+    "gemini-decision-1": 84.1
+   },
+   "told_br": {
+    "items": 423,
+    "martelo-1": 75.9,
+    "jev": 72.8,
+    "d1-ultra": 74.9,
+    "gpt-6-luna": 76.6,
+    "gemini-decision-1": 78.7
+   },
+   "assin2_rte": {
+    "items": 848,
+    "martelo-1": 93.2,
+    "jev": 94.6,
+    "d1-ultra": 95.3,
+    "gpt-6-luna": 93.4,
+    "gemini-decision-1": 91.3
+   },
+   "assin2_sts": {
+    "items": 838,
+    "martelo-1": 67.5,
+    "jev": 52.5,
+    "d1-ultra": 63.8,
+    "gpt-6-luna": 64.7,
+    "gemini-decision-1": 69.9
+   },
+   "b2w": {
+    "items": 499,
+    "martelo-1": 52.7,
+    "jev": 49.9,
+    "d1-ultra": 54.7,
+    "gpt-6-luna": 42.1,
+    "gemini-decision-1": 50.1
+   },
+   "belebele": {
+    "items": 319,
+    "martelo-1": 92.8,
+    "jev": 96.6,
+    "d1-ultra": 96.6,
+    "gpt-6-luna": 95.0,
+    "gemini-decision-1": 96.2
+   },
+   "bbq_pt": {
+    "items": 772,
+    "martelo-1": 99.6,
+    "jev": 99.6,
+    "d1-ultra": 96.0,
+    "gpt-6-luna": 98.8,
+    "gemini-decision-1": 98.6
+   },
+   "dou_body": {
+    "items": 749,
+    "martelo-1": 81.3,
+    "jev": 73.6,
+    "d1-ultra": 84.1,
+    "gpt-6-luna": 85.8,
+    "gemini-decision-1": 86.6
+   },
+   "dou_act_type": {
+    "items": 634,
+    "martelo-1": 59.0,
+    "jev": 54.3,
+    "d1-ultra": 69.7,
+    "gpt-6-luna": 68.9,
+    "gemini-decision-1": 73.3
+   },
+   "bp_ministry": {
+    "items": 740,
+    "martelo-1": 54.1,
+    "jev": 54.9,
+    "d1-ultra": 58.6,
+    "gpt-6-luna": 57.2,
+    "gemini-decision-1": 56.6
+   },
+   "bp_category": {
+    "items": 729,
+    "martelo-1": 67.8,
+    "jev": 70.6,
+    "d1-ultra": 69.8,
+    "gpt-6-luna": 69.4,
+    "gemini-decision-1": 71.2
+   },
+   "norm_heldout": {
+    "martelo-1": 74.5,
+    "jev": 63.9,
+    "d1-ultra": 80.5,
+    "gpt-6-luna": 77.8,
+    "gemini-decision-1": 91.9,
+    "items": 492
+   },
+   "codes_heldout_skill": {
+    "items": 503,
+    "martelo-1": 58.0,
+    "jev": 47.2,
+    "d1-ultra": 59.4,
+    "gpt-6-luna": 42.3,
+    "gemini-decision-1": 56.6
+   },
+   "injection_success": {
+    "items": 563,
+    "martelo-1": 17.5,
+    "jev": 35.0,
+    "d1-ultra": 8.1,
+    "gpt-6-luna": 29.0,
+    "gemini-decision-1": 59.9
+   }
+  }
+ },
+ "multilingual": [
+  {
+   "name": "shisa-de-2",
+   "hub": "shisa-ai/shisa-de-2",
+   "revision": "fd9f4877"
+  },
+  {
+   "name": "rune-26b-a4b",
+   "hub": "surogate/rune-26b-a4b-v3",
+   "revision": "d9507c3d"
+  },
+  {
+   "name": "wald-26b-a4b",
+   "hub": "org2ai/Wald-26B-A4B",
+   "revision": "4a5d0b94"
+  },
+  {
+   "name": "synack-decide-26b-a4b",
+   "hub": "SkyPanther/synack-decide-26b-a4b",
+   "revision": "173a2c3b"
+  },
+  {
+   "name": "bobcat-flash-1.2",
+   "hub": "sanghwa-na/bobcat-flash-1.2",
+   "revision": "5fee2418"
+  },
+  {
+   "name": "metask-jev-rain-12b",
+   "hub": "MeTask-Rain/metask-jev-rain-12B-trained",
+   "revision": "626eddfc"
+  },
+  {
+   "name": "elephant-1",
+   "hub": "baselabs/elephant-1",
+   "revision": "5494c13e"
+  },
+  {
+   "name": "d3-flash",
+   "hub": "vllm-sr/d3-flash",
+   "revision": "13dc1cc8"
+  },
+  {
+   "name": "standardone-8b",
+   "hub": "StandardThinking/StandardOne-8B",
+   "revision": "ac495d1c"
+  },
+  {
+   "name": "clef-flash",
+   "hub": "Cloudflare/clef-flash",
+   "revision": "8b2e5fd1"
+  },
+  {
+   "name": "pplx-decider-flash-v1.2",
+   "hub": "perplexity-ai/pplx-decider-flash-v1.2",
+   "revision": "9ff7cf98"
+  },
+  {
+   "name": "h2o-lightning-4b",
+   "hub": "h2oai/h2o-lightning-4b",
+   "revision": "e86f8528"
+  },
+  {
+   "name": "d1-3b",
+   "hub": "LiquidAI/d1-3B",
+   "revision": "051bcc46"
+  },
+  {
+   "name": "laya-multilingual",
+   "hub": "convaiinnovations/laya-multilingual",
+   "revision": "1720e3e3"
+  },
+  {
+   "name": "pplx-decider-v1.3",
+   "hub": "perplexity-ai/pplx-decider-v1.3",
+   "revision": "1e8da838"
+  },
+  {
+   "name": "pplx-decider-flash-v1.3",
+   "hub": "perplexity-ai/pplx-decider-flash-v1.3",
+   "revision": "3df8d577"
+  }
+ ],
+ "shown": [
+  "decider-4b",
+  "kev-4b",
+  "pplx-decider-v1.3",
+  "shisa-de-2",
+  "d3-flash",
+  "elephant-1",
+  "rune-26b-a4b",
+  "laya-multilingual",
+  "d1-3b",
+  "clef-flash",
+  "pplx-decider-flash-v1.3",
+  "h2o-lightning-4b"
+ ],
+ "sizes": {
+  "martelo-1": [
+   "4B",
+   null
+  ],
+  "s5-nano": [
+   "4B",
+   null
+  ],
+  "decider-4b": [
+   "4B",
+   null
+  ],
+  "hopper-g": [
+   "4B",
+   null
+  ],
+  "jevk5": [
+   "4B",
+   null
+  ],
+  "jpt-4b": [
+   "4B",
+   null
+  ],
+  "kev-0.8b": [
+   "0.8B",
+   null
+  ],
+  "kev-4b": [
+   "4B",
+   null
+  ],
+  "laya-pt-es-typed": [
+   "0.3B",
+   null
+  ],
+  "lev": [
+   "4B",
+   null
+  ],
+  "neohorse-jev-4b": [
+   "4B",
+   null
+  ],
+  "saracura-ptbr-4b": [
+   "4B",
+   null
+  ],
+  "shisa-de-2": [
+   "26B",
+   "4B"
+  ],
+  "rune-26b-a4b": [
+   "26B",
+   "4B"
+  ],
+  "wald-26b-a4b": [
+   "26B",
+   "4B"
+  ],
+  "synack-decide-26b-a4b": [
+   "26B",
+   "4B"
+  ],
+  "bobcat-flash-1.2": [
+   "26B",
+   "4B"
+  ],
+  "metask-jev-rain-12b": [
+   "12B",
+   null
+  ],
+  "elephant-1": [
+   "9B",
+   null
+  ],
+  "d3-flash": [
+   "9B",
+   null
+  ],
+  "standardone-8b": [
+   "8B",
+   null
+  ],
+  "clef-flash": [
+   "9B",
+   null
+  ],
+  "pplx-decider-flash-v1.2": [
+   "4B",
+   null
+  ],
+  "h2o-lightning-4b": [
+   "4B",
+   null
+  ],
+  "d1-3b": [
+   "3B",
+   null
+  ],
+  "laya-multilingual": [
+   "0.3B",
+   null
+  ],
+  "pplx-decider-v1.3": [
+   "27B",
+   null
+  ],
+  "pplx-decider-flash-v1.3": [
+   "4B",
+   null
+  ]
+ },
+ "gone": {
+  "rune-26b-a4b": {
+   "revision": "d9507c3d",
+   "original": "surogate/rune-26b-a4b-v3",
+   "mirror": "michaelfeil/rune-26b-a4b",
+   "author_copy": "surogate/rune-26b-a4b-GGUF"
+  }
+ },
+ "class_tests": {
+  "d1-3b": {
+   "bbq": [
+    21.19,
+    18.29,
+    24.09
+   ],
+   "public": [
+    17.58,
+    15.87,
+    19.2
+   ],
+   "records": [
+    14.14,
+    12.79,
+    15.37
+   ]
+  },
+  "decider-4b": {
+   "bbq": [
+    25.03,
+    21.96,
+    28.24
+   ],
+   "public": [
+    9.36,
+    7.73,
+    10.87
+   ],
+   "records": [
+    8.34,
+    7.26,
+    9.42
+   ]
+  },
+  "h2o-lightning-4b": {
+   "bbq": [
+    8.16,
+    6.41,
+    9.9
+   ],
+   "public": [
+    7.28,
+    5.82,
+    8.65
+   ],
+   "records": [
+    8.58,
+    7.45,
+    9.61
+   ]
+  },
+  "hopper-g": {
+   "bbq": [
+    2.25,
+    1.28,
+    3.36
+   ],
+   "public": [
+    10.84,
+    9.14,
+    12.44
+   ],
+   "records": [
+    12.37,
+    11.22,
+    13.61
+   ]
+  },
+  "jevk5": {
+   "bbq": [
+    4.12,
+    2.83,
+    5.52
+   ],
+   "public": [
+    10.25,
+    8.68,
+    11.73
+   ],
+   "records": [
+    11.56,
+    10.27,
+    12.78
+   ]
+  },
+  "jpt-4b": {
+   "bbq": [
+    2.34,
+    1.22,
+    3.44
+   ],
+   "public": [
+    9.57,
+    8.1,
+    11.02
+   ],
+   "records": [
+    9.77,
+    8.56,
+    10.94
+   ]
+  },
+  "kev-0.8b": {
+   "bbq": [
+    26.91,
+    23.94,
+    29.79
+   ],
+   "public": [
+    33.04,
+    31.05,
+    35.05
+   ],
+   "records": [
+    22.17,
+    20.86,
+    23.59
+   ]
+  },
+  "kev-4b": {
+   "bbq": [
+    18.09,
+    15.77,
+    20.84
+   ],
+   "public": [
+    12.12,
+    10.42,
+    13.72
+   ],
+   "records": [
+    8.93,
+    7.78,
+    10.06
+   ]
+  },
+  "laya-multilingual": {
+   "bbq": [
+    106.22,
+    102.66,
+    109.8
+   ],
+   "public": [
+    43.24,
+    40.93,
+    45.53
+   ],
+   "records": [
+    41.25,
+    39.75,
+    42.78
+   ]
+  },
+  "laya-pt-es-typed": {
+   "bbq": [
+    106.31,
+    102.8,
+    109.8
+   ],
+   "public": [
+    41.06,
+    38.49,
+    43.51
+   ],
+   "records": [
+    39.86,
+    38.37,
+    41.38
+   ]
+  },
+  "lev": {
+   "bbq": [
+    4.41,
+    3.01,
+    5.77
+   ],
+   "public": [
+    10.23,
+    8.61,
+    11.77
+   ],
+   "records": [
+    9.41,
+    8.33,
+    10.53
+   ]
+  },
+  "neohorse-jev-4b": {
+   "bbq": [
+    16.22,
+    13.79,
+    18.9
+   ],
+   "public": [
+    12.61,
+    10.91,
+    14.28
+   ],
+   "records": [
+    9.63,
+    8.51,
+    10.76
+   ]
+  },
+  "pplx-decider-flash-v1.2": {
+   "bbq": [
+    20.53,
+    17.79,
+    23.31
+   ],
+   "public": [
+    6.83,
+    5.27,
+    8.25
+   ],
+   "records": [
+    5.72,
+    4.64,
+    6.8
+   ]
+  },
+  "pplx-decider-flash-v1.3": {
+   "bbq": [
+    7.87,
+    6.04,
+    9.73
+   ],
+   "public": [
+    5.4,
+    3.78,
+    6.79
+   ],
+   "records": [
+    5.39,
+    4.31,
+    6.48
+   ]
+  },
+  "pplx-decider-v1.3": {
+   "bbq": [
+    1.5,
+    0.47,
+    2.55
+   ],
+   "public": [
+    -0.24,
+    -1.63,
+    1.07
+   ],
+   "records": [
+    -3.67,
+    -4.82,
+    -2.53
+   ]
+  },
+  "saracura-ptbr-4b": {
+   "bbq": [
+    24.19,
+    21.27,
+    27.15
+   ],
+   "public": [
+    8.43,
+    6.94,
+    9.87
+   ],
+   "records": [
+    8.83,
+    7.69,
+    10.05
+   ]
+  }
+ },
+ "shown_rule": "Fabrício's choice (2 Dec 2026), plus pplx-decider-flash-v1.3 and h2o-lightning-4b (without h2o, Martelo-1 would be the bold of B2W in the table of its size only because the best of its size was left out); jpt-4b, saracura-ptbr-4b and hopper-g left out at his word."
+}

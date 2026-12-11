@@ -1,0 +1,12 @@
+{
+ "martelo-1": {
+  "similarity/assin2_sts": {
+   "median": 68.36,
+   "most_probable": 64.4
+  },
+  "rating/b2w": {
+   "median": 52.6,
+   "most_probable": 51.9
+  }
+ }
+}
