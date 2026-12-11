@@ -1,14 +1,21 @@
-# Martelo-1: the paper's numbers, from the test items
+# Martelo-1: A Small Decision Model for Brazilian Portuguese
 
-This repository holds what is needed to check the numbers in the paper *Martelo-1: A Small Decision Model for Brazilian
-Portuguese* against the evaluation's results:
+**Fabrício Carraro** (Universidad Internacional Menéndez Pelayo) and **Hugo Abonizio** (Maritaca AI)
+
+Paper: to appear · Model: [fabriciocarraro/Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1) (weights,
+calibration and inference server, Apache 2.0)
+
+Martelo-1 is an open 4.2B-parameter decision model for Brazilian Portuguese: given a text and a question with a fixed set
+of options, it scores each option from next-token probabilities and answers with temperature-scaled probabilities. It is S5-nano
+fine-tuned on 214,778 examples labelled by code, by teacher models and by people. Across 11 Portuguese test sets it reaches
+75.6% mean accuracy, ranking second of 28 models, behind only a 27B dense model, and 4.0 points ahead of the best other
+decision model of up to 4B.
+
+This repository holds what is needed to check the paper's numbers against the evaluation's results:
 
 - the result of every model on every test item, without the items' texts;
 - the code that turns those results into the paper's accuracies, paired differences and bootstrap intervals;
 - the generator of the paper's tables and of the numbers its text quotes.
-
-The model itself, its calibration and its inference server are on Hugging Face:
-[fabriciocarraro/Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1).
 
 ## Reproduce
 
@@ -25,6 +32,28 @@ with compensated summation, as the evaluation did; an earlier version agrees onl
    draws each in plain Python, run in parallel; the step takes about four minutes on six cores.
 2. It runs the paper's table generator on `inputs/` and checks that each file it writes is identical, byte for byte, to
    the tables in `paper/tables/`.
+
+When everything agrees, it ends with:
+
+```
+== recomputing the paper's numbers from the per-item results
+  ok  answers from the logits: 109,668 values
+  ok  accuracy of every model on the 11 sets: 308 values
+  ok  Table 11's paired tests: 144 values
+  ok  the DOU's ministry and the knowledge sets: 18 values
+  ok  the ranking's readings and intervals: 120 values
+  ok  the naive control: 205 values
+  ok  where the gain comes from: 158 values
+  ok  the November acts: 166 values
+  ok  the score rule: 4 values
+ASSIN 2 STS, accuracy in %:
+  martelo-1: 68.4 by the paper's rule (...) | 64.4 by the most probable level | 66.1 by the median at temperature 1 | 58.7 by the median, right only at the rounded gold
+  s5-nano: 57.2 by the paper's rule (...) | 54.0 by the most probable level | 54.0 by the median at temperature 1 | 49.9 by the median, right only at the rounded gold
+every recomputed value equals the paper's
+== rebuilding the paper's tables from inputs/
+...
+all 15 tables are identical to the paper's, byte for byte
+```
 
 `python reproduce.py --tables` runs only the second step (a few seconds). `--figures` also draws the paper's two plots
 into `out/figures/` with the paper's own code.
@@ -116,4 +145,18 @@ applied to Martelo-1 and S5-nano alone until 11 December 2026.
 
 ## Licence
 
-Apache 2.0.
+The code and the files in this repository are released under Apache 2.0. They hold no content from the benchmarks, only
+their item ids and the models' results on them; each benchmark keeps its own licence (HateBR and B2W-Reviews01, for
+instance, are for non-commercial use).
+
+## Citation
+
+```bibtex
+@misc{carraro2026martelo,
+  title  = {Martelo-1: A Small Decision Model for Brazilian Portuguese},
+  author = {Carraro, Fabr{\'\i}cio and Abonizio, Hugo},
+  year   = {2026},
+  note   = {Technical report},
+  url    = {https://github.com/fabriciocarraro/Martelo-1-paper}
+}
+```
