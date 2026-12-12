@@ -1,6 +1,7 @@
 # Martelo-1: A Small Decision Model for Brazilian Portuguese
 
-**Fabrício Carraro** (Universidad Internacional Menéndez Pelayo) and **Hugo Abonizio** (Maritaca AI)
+**Fabrício Carraro** (Universidad Internacional Menéndez Pelayo), **Hugo Abonizio** (Maritaca AI) and
+**Rodolfo Joel Zevallos** (Universitat Pompeu Fabra)
 
 Paper: technical report, December 2026 (link to follow) · Model: [fabriciocarraro/Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1) (weights,
 calibration and inference server, Apache 2.0)
@@ -173,7 +174,7 @@ instance, are for non-commercial use).
 ```bibtex
 @misc{carraro2026martelo,
   title  = {Martelo-1: A Small Decision Model for Brazilian Portuguese},
-  author = {Carraro, Fabr{\'\i}cio and Abonizio, Hugo},
+  author = {Carraro, Fabr{\'\i}cio and Abonizio, Hugo and Zevallos, Rodolfo Joel},
   year   = {2026},
   note   = {Technical report},
   url    = {https://github.com/fabriciocarraro/Martelo-1-paper}
