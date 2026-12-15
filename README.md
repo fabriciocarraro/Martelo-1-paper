@@ -3,7 +3,7 @@
 **Fabrício Carraro** (Universidad Internacional Menéndez Pelayo), **Hugo Abonizio** (Maritaca AI) and
 **Rodolfo Joel Zevallos** (Universitat Pompeu Fabra)
 
-Paper: technical report, December 2026 (link to follow) · Model: [fabriciocarraro/Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1) (weights,
+Paper: [arXiv:2612.19516](https://arxiv.org/abs/2612.19516) (technical report, December 2026) · Model: [fabriciocarraro/Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1) (weights,
 calibration and inference server, Apache 2.0)
 
 Martelo-1 is an open 4.2B-parameter decision model for Brazilian Portuguese: given a text and a question with a fixed set
@@ -173,10 +173,15 @@ instance, are for non-commercial use).
 
 ```bibtex
 @misc{carraro2026martelo,
-  title  = {Martelo-1: A Small Decision Model for Brazilian Portuguese},
-  author = {Carraro, Fabr{\'\i}cio and Abonizio, Hugo and Zevallos, Rodolfo Joel},
-  year   = {2026},
-  note   = {Technical report},
-  url    = {https://github.com/fabriciocarraro/Martelo-1-paper}
+  title         = {Martelo-1: A Small Decision Model for Brazilian Portuguese},
+  author        = {Carraro, Fabr{\'\i}cio and Abonizio, Hugo and Zevallos, Rodolfo Joel},
+  year          = {2026},
+  eprint        = {2612.19516},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.19516}
 }
 ```
+
+The tag [`v1`](https://github.com/fabriciocarraro/Martelo-1-paper/tree/v1) holds this repository as it was when the
+paper's first version was submitted.
